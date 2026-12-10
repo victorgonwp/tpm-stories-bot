@@ -1,0 +1,147 @@
+#!/usr/bin/env node
+/**
+ * Publicador automático de Stories — Tudo Pra Mulher (@tudopramulherbotucatu)
+ * Instagram API with Instagram Login (graph.instagram.com/v22.0) — não exige Página do Facebook.
+ * Funciona tanto no GitHub Actions (24/7 na nuvem) quanto localmente em Node 20+/22+.
+ */
+const fs = require('fs');
+const path = require('path');
+
+const DIR = __dirname;
+const SCHEDULE_PATH = path.join(DIR, 'schedule_dezembro.json');
+const STATE_PATH = path.join(DIR, 'published_state.json');
+
+const HOST = process.env.IG_API_HOST || 'graph.instagram.com';
+const VER = process.env.IG_API_VERSION || 'v22.0';
+let IG_USER_ID = (process.env.IG_USER_ID || '').trim();
+const ACCESS_TOKEN = (process.env.IG_ACCESS_TOKEN || '').trim();
+const IMAGE_BASE_URL = (process.env.IMAGE_BASE_URL || '').trim().replace(/\/+$/, '');
+const LOOKBACK_MIN = Number(process.env.LOOKBACK_MINUTES || 120);
+const TZ_OFFSET = '-03:00'; // America/Sao_Paulo
+
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+function loadState() {
+  if (!fs.existsSync(STATE_PATH)) return { published: {} };
+  return JSON.parse(fs.readFileSync(STATE_PATH, 'utf8'));
+}
+
+function saveState(state) {
+  fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n', 'utf8');
+}
+
+async function apiGet(endpoint, params = {}) {
+  const qs = new URLSearchParams({ ...params, access_token: ACCESS_TOKEN });
+  const res = await fetch(`https://${HOST}/${VER}/${endpoint}?${qs}`);
+  const data = await res.json();
+  if (!res.ok || data.error) throw new Error(`GET ${endpoint} (${res.status}): ${JSON.stringify(data)}`);
+  return data;
+}
+
+async function apiPost(endpoint, params) {
+  const body = new URLSearchParams({ ...params, access_token: ACCESS_TOKEN });
+  const res = await fetch(`https://${HOST}/${VER}/${endpoint}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body,
+  });
+  const data = await res.json();
+  if (!res.ok || data.error) throw new Error(`POST ${endpoint} (${res.status}): ${JSON.stringify(data)}`);
+  return data;
+}
+
+async function resolveUserId() {
+  if (IG_USER_ID) return IG_USER_ID;
+  const me = await apiGet('me', { fields: 'user_id,id,username' });
+  IG_USER_ID = String(me.user_id || me.id);
+  console.log(`Conta resolvida automaticamente: @${me.username || '?'} (IG_USER_ID=${IG_USER_ID})`);
+  return IG_USER_ID;
+}
+
+async function waitContainer(creationId, maxAttempts = 14) {
+  for (let i = 1; i <= maxAttempts; i++) {
+    const st = await apiGet(creationId, { fields: 'status_code' });
+    if (st.status_code === 'FINISHED') return;
+    if (st.status_code === 'ERROR' || st.status_code === 'EXPIRED') {
+      throw new Error(`Container ${creationId} status=${st.status_code}`);
+    }
+    await sleep(3000);
+  }
+}
+
+async function publishStory(storyId) {
+  const uid = await resolveUserId();
+  const imageUrl = `${IMAGE_BASE_URL}/${encodeURIComponent(storyId)}.jpg`;
+  const head = await fetch(imageUrl, { method: 'HEAD' });
+  if (!head.ok) throw new Error(`Imagem inacessível (${head.status}): ${imageUrl}`);
+
+  console.log(`→ Criando Story: ${storyId}`);
+  const created = await apiPost(`${uid}/media`, { media_type: 'STORIES', image_url: imageUrl });
+  await sleep(3000);
+  await waitContainer(created.id);
+  const published = await apiPost(`${uid}/media_publish`, { creation_id: created.id });
+  console.log(`✓ Publicado: ${storyId} (media_id=${published.id})`);
+  return { creation_id: created.id, media_id: published.id, published_at: new Date().toISOString() };
+}
+
+async function main() {
+  const mode = process.env.RUN_MODE || process.argv[2] || '--run';
+  const testId = (process.env.TEST_STORY_ID || process.argv[3] || '').trim();
+
+  if (mode === '--test-one' || mode === 'test-one') {
+    if (!ACCESS_TOKEN || !IMAGE_BASE_URL) throw new Error('Defina IG_ACCESS_TOKEN e IMAGE_BASE_URL');
+    await publishStory(testId || 'S41_Fase_PreAbertura');
+    return;
+  }
+
+  const sched = JSON.parse(fs.readFileSync(SCHEDULE_PATH, 'utf8'));
+  const state = loadState();
+  const now = Date.now();
+  const lookbackMs = LOOKBACK_MIN * 60 * 1000;
+
+  const due = sched.stories.filter(item => {
+    const key = `${item.date}_${item.time}_${item.id}`;
+    if (state.published[key]) return false;
+    const ts = Date.parse(`${item.date}T${item.time}:00${TZ_OFFSET}`);
+    return ts <= now && (now - ts) <= lookbackMs;
+  });
+
+  const pending = sched.stories.filter(item => {
+    const key = `${item.date}_${item.time}_${item.id}`;
+    return !state.published[key] && Date.parse(`${item.date}T${item.time}:00${TZ_OFFSET}`) > now;
+  });
+
+  console.log(`BRT agora: ${new Date(now - 3 * 3600 * 1000).toISOString().replace('T', ' ').slice(0, 19)} | Publicados: ${Object.keys(state.published).length}/${sched.stories.length} | Na janela: ${due.length} | Futuros: ${pending.length}`);
+
+  if (mode === '--dry-run' || mode === 'dry-run') {
+    console.log('Na janela:', due.map(d => `${d.date} ${d.time} ${d.id}`));
+    console.log('Próximos 8:', pending.slice(0, 8).map(d => `${d.date} ${d.time} ${d.id}`));
+    return;
+  }
+
+  if (!due.length) {
+    console.log('Nenhum Story pendente nesta janela. Encerrando.');
+    return;
+  }
+  if (!ACCESS_TOKEN || !IMAGE_BASE_URL) throw new Error('Defina IG_ACCESS_TOKEN e IMAGE_BASE_URL nos Secrets/Variables do repositório.');
+
+  let sent = 0;
+  for (let i = 0; i < due.length; i++) {
+    const item = due[i];
+    const key = `${item.date}_${item.time}_${item.id}`;
+    try {
+      state.published[key] = await publishStory(item.id);
+      saveState(state);
+      sent++;
+      if (i < due.length - 1) {
+        console.log('Aguardando 35s para preservar a ordem da sequência...');
+        await sleep(35000);
+      }
+    } catch (err) {
+      console.error(`✗ Erro em ${key}: ${err.message}`);
+    }
+  }
+  console.log(`Rodada finalizada. Enviados agora: ${sent}/${due.length}.`);
+}
+
+main().catch(e => { console.error(e); process.exit(1); });

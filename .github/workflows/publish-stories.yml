@@ -1,0 +1,59 @@
+name: Publicar Stories Instagram (Tudo Pra Mulher)
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Modo de execução'
+        required: true
+        default: 'run'
+        type: choice
+        options:
+          - run
+          - dry-run
+          - test-one
+      story_id:
+        description: 'ID do Story (usado apenas em test-one, ex.: S05_Valores_Classica_Salvia)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-ig-stories
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Executar publicador de Stories
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IMAGE_BASE_URL: ${{ vars.IMAGE_BASE_URL || format('https://{0}.github.io/{1}/stories_jpg', github.repository_owner, github.event.repository.name) }}
+          RUN_MODE: ${{ inputs.mode || 'run' }}
+          TEST_STORY_ID: ${{ inputs.story_id || '' }}
+          LOOKBACK_MINUTES: '180'
+        run: node publish_due_stories.js
+
+      - name: Salvar histórico published_state.json
+        run: |
+          if [ -n "$(git status --porcelain published_state.json)" ]; then
+            git config user.name "tpm-stories-bot"
+            git config user.email "bot@users.noreply.github.com"
+            git add published_state.json
+            git commit -m "chore: registrar stories publicados"
+            git push
+          fi
