@@ -41,7 +41,8 @@ jobs:
       - name: Executar publicador de Stories
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID || vars.IG_USER_ID || '' }}
+          IG_API_HOST: ${{ vars.IG_API_HOST || '' }}
           IMAGE_BASE_URL: ${{ vars.IMAGE_BASE_URL || format('https://{0}.github.io/{1}/stories_jpg', github.repository_owner, github.event.repository.name) }}
           RUN_MODE: ${{ inputs.mode || 'run' }}
           TEST_STORY_ID: ${{ inputs.story_id || '' }}
@@ -49,6 +50,7 @@ jobs:
         run: node publish_due_stories.js
 
       - name: Salvar histórico published_state.json
+        if: always()
         run: |
           if [ -n "$(git status --porcelain published_state.json)" ]; then
             git config user.name "tpm-stories-bot"

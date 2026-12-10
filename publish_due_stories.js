@@ -11,10 +11,11 @@ const DIR = __dirname;
 const SCHEDULE_PATH = path.join(DIR, 'schedule_dezembro.json');
 const STATE_PATH = path.join(DIR, 'published_state.json');
 
-const HOST = process.env.IG_API_HOST || 'graph.instagram.com';
 const VER = process.env.IG_API_VERSION || 'v22.0';
+const DEFAULT_IG_USER_ID = '17841442312130338';
 let IG_USER_ID = (process.env.IG_USER_ID || '').trim();
 const ACCESS_TOKEN = (process.env.IG_ACCESS_TOKEN || '').trim();
+const HOST = (process.env.IG_API_HOST || '').trim() || (ACCESS_TOKEN.startsWith('EA') ? 'graph.facebook.com' : 'graph.instagram.com');
 const IMAGE_BASE_URL = (process.env.IMAGE_BASE_URL || '').trim().replace(/\/+$/, '');
 const LOOKBACK_MIN = Number(process.env.LOOKBACK_MINUTES || 120);
 const TZ_OFFSET = '-03:00'; // America/Sao_Paulo
@@ -52,21 +53,35 @@ async function apiPost(endpoint, params) {
 
 async function resolveUserId() {
   if (IG_USER_ID) return IG_USER_ID;
-  const me = await apiGet('me', { fields: 'user_id,id,username' });
-  IG_USER_ID = String(me.user_id || me.id);
-  console.log(`Conta resolvida automaticamente: @${me.username || '?'} (IG_USER_ID=${IG_USER_ID})`);
+  const prefix = ACCESS_TOKEN ? ACCESS_TOKEN.slice(0, 2) : '??';
+  if (HOST === 'graph.facebook.com') {
+    IG_USER_ID = DEFAULT_IG_USER_ID;
+    console.log(`Host: ${HOST}/${VER} (token ${prefix}***) | IG_USER_ID=${IG_USER_ID}`);
+    return IG_USER_ID;
+  }
+  try {
+    const me = await apiGet('me', { fields: 'user_id,id,username' });
+    IG_USER_ID = String(me.user_id || me.id || DEFAULT_IG_USER_ID);
+    console.log(`Host: ${HOST}/${VER} (token ${prefix}***) | Conta: @${me.username || '?'} (IG_USER_ID=${IG_USER_ID})`);
+  } catch (err) {
+    IG_USER_ID = DEFAULT_IG_USER_ID;
+    console.log(`Host: ${HOST}/${VER} (token ${prefix}***) | Fallback IG_USER_ID=${IG_USER_ID} (${err.message})`);
+  }
   return IG_USER_ID;
 }
 
 async function waitContainer(creationId, maxAttempts = 14) {
+  let lastStatus = 'UNKNOWN';
   for (let i = 1; i <= maxAttempts; i++) {
     const st = await apiGet(creationId, { fields: 'status_code' });
-    if (st.status_code === 'FINISHED') return;
-    if (st.status_code === 'ERROR' || st.status_code === 'EXPIRED') {
-      throw new Error(`Container ${creationId} status=${st.status_code}`);
+    lastStatus = st.status_code || 'UNKNOWN';
+    if (lastStatus === 'FINISHED') return;
+    if (lastStatus === 'ERROR' || lastStatus === 'EXPIRED') {
+      throw new Error(`Container ${creationId} status=${lastStatus}`);
     }
     await sleep(3000);
   }
+  throw new Error(`Timeout aguardando container ${creationId} (ultimo status=${lastStatus})`);
 }
 
 async function publishStory(storyId) {
@@ -142,6 +157,7 @@ async function main() {
     }
   }
   console.log(`Rodada finalizada. Enviados agora: ${sent}/${due.length}.`);
+  if (due.length > 0 && sent < due.length) process.exitCode = 1;
 }
 
 main().catch(e => { console.error(e); process.exit(1); });
