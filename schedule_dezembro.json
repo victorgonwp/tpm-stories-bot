@@ -319,6 +319,156 @@
       "linkUrl": "https://wa.me/5514981075877?text=Quero%20sobre%20tratamento%20capilar"
     },
     {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:20",
+      "id": "S11_Toxina_Capa",
+      "file": "06_Stories_Prontos/S11_Toxina_Capa.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:21",
+      "id": "S12_Toxina_3Regioes",
+      "file": "06_Stories_Prontos/S12_Toxina_3Regioes.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:22",
+      "id": "S13_Toxina_PrazoNatal",
+      "file": "06_Stories_Prontos/S13_Toxina_PrazoNatal.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:23",
+      "id": "S14_Toxina_Naturalidade",
+      "file": "06_Stories_Prontos/S14_Toxina_Naturalidade.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:30",
+      "id": "S18_Labios_Capa",
+      "file": "06_Stories_Prontos/S18_Labios_Capa.png",
+      "linkKey": "labios",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Labios"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:31",
+      "id": "S19_Labios_OQueEsperar",
+      "file": "06_Stories_Prontos/S19_Labios_OQueEsperar.png",
+      "linkKey": "labios",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Labios"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:32",
+      "id": "S20_Labios_JanelaNatal",
+      "file": "06_Stories_Prontos/S20_Labios_JanelaNatal.png",
+      "linkKey": "labios",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Labios"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:33",
+      "id": "S21_Labios_1mlNatural",
+      "file": "06_Stories_Prontos/S21_Labios_1mlNatural.png",
+      "linkKey": "labios",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Labios"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:40",
+      "id": "S24_Micro_Capa",
+      "file": "06_Stories_Prontos/S24_Micro_Capa.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20sobre%20Microagulhamento"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:41",
+      "id": "S25_Micro_Face",
+      "file": "06_Stories_Prontos/S25_Micro_Face.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20sobre%20Microagulhamento"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:42",
+      "id": "S26_Micro_Sobrancelha",
+      "file": "06_Stories_Prontos/S26_Micro_Sobrancelha.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20sobre%20Microagulhamento"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:43",
+      "id": "S27_Micro_OQueSaoExossomos",
+      "file": "06_Stories_Prontos/S27_Micro_OQueSaoExossomos.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20sobre%20Microagulhamento"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:50",
+      "id": "S10_Agenda_ComoAgendar",
+      "file": "06_Stories_Prontos/S10_Agenda_ComoAgendar.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20dezembro"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:51",
+      "id": "S38_FAQ_Pagamento",
+      "file": "06_Stories_Prontos/S38_FAQ_Pagamento.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20dezembro"
+    },
+    {
+      "seq": true,
+      "date": "2026-12-10",
+      "dow": "Qui",
+      "time": "18:52",
+      "id": "S40_FAQ_EnderecoHorarios",
+      "file": "06_Stories_Prontos/S40_FAQ_EnderecoHorarios.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20dezembro"
+    },
+    {
       "seq": 11,
       "date": "2026-12-10",
       "dow": "Qui",
