@@ -140,12 +140,12 @@ async function main() {
     console.log('Nenhum Story pendente nesta janela. Encerrando.');
     return;
   }
-  // Respiro automático se a Meta retornou "API access blocked" recentemente (evita martelar API a cada 15 min)
+  // Evita martelar a Meta a cada 15 min durante Action Block (tenta 1x por hora e mantém aviso de falha no e-mail do GitHub)
   if (state.last_error && /API access blocked|"code":200/i.test(state.last_error.error || '') && state.last_error.at) {
     const elapsedMin = (now - Date.parse(state.last_error.at)) / 60000;
-    const cooldownMin = Number(process.env.BLOCK_COOLDOWN_MINUTES || 180);
+    const cooldownMin = Number(process.env.BLOCK_COOLDOWN_MINUTES || 60);
     if (elapsedMin >= 0 && elapsedMin < cooldownMin) {
-      console.log(`Em pausa protetiva (${Math.round(elapsedMin)}/${cooldownMin} min) após bloqueio temporário da Meta (code 200). Tentará novamente automaticamente após o intervalo.`);
+      console.log(`Aguardando intervalo de segurança (${Math.round(elapsedMin)}/${cooldownMin} min) após bloqueio temporário da Meta (code 200) para não agravar o Action Block. Nova tentativa automática na próxima janela.`);
       return;
     }
   }
