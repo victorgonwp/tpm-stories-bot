@@ -255,5 +255,10 @@
       "media_id": "18156557365518102",
       "published_at": "2026-12-11T18:30:37.696Z"
     }
+  },
+  "last_error": {
+    "at": "2026-12-11T22:30:28.010Z",
+    "key": "2026-12-11_18:00_S10_Agenda_ComoAgendar",
+    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApMm8N59qzQWySXqNJOR38i\"}}"
   }
 }
