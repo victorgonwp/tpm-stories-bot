@@ -18,6 +18,7 @@ const ACCESS_TOKEN = (process.env.IG_ACCESS_TOKEN || '').trim();
 const HOST = (process.env.IG_API_HOST || '').trim() || (ACCESS_TOKEN.startsWith('EA') ? 'graph.facebook.com' : 'graph.instagram.com');
 const IMAGE_BASE_URL = (process.env.IMAGE_BASE_URL || '').trim().replace(/\/+$/, '');
 const LOOKBACK_MIN = Number(process.env.LOOKBACK_MINUTES || 120);
+const LOOKAHEAD_MIN = Number(process.env.LOOKAHEAD_MINUTES || 6);
 const TZ_OFFSET = '-03:00'; // America/Sao_Paulo
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -113,17 +114,18 @@ async function main() {
   const state = loadState();
   const now = Date.now();
   const lookbackMs = LOOKBACK_MIN * 60 * 1000;
+  const lookaheadMs = LOOKAHEAD_MIN * 60 * 1000;
 
   const due = sched.stories.filter(item => {
     const key = `${item.date}_${item.time}_${item.id}`;
     if (state.published[key]) return false;
     const ts = Date.parse(`${item.date}T${item.time}:00${TZ_OFFSET}`);
-    return ts <= now && (now - ts) <= lookbackMs;
+    return ts <= (now + lookaheadMs) && (now - ts) <= lookbackMs;
   });
 
   const pending = sched.stories.filter(item => {
     const key = `${item.date}_${item.time}_${item.id}`;
-    return !state.published[key] && Date.parse(`${item.date}T${item.time}:00${TZ_OFFSET}`) > now;
+    return !state.published[key] && Date.parse(`${item.date}T${item.time}:00${TZ_OFFSET}`) > (now + lookaheadMs);
   });
 
   console.log(`BRT agora: ${new Date(now - 3 * 3600 * 1000).toISOString().replace('T', ' ').slice(0, 19)} | Publicados: ${Object.keys(state.published).length}/${sched.stories.length} | Na janela: ${due.length} | Futuros: ${pending.length}`);
