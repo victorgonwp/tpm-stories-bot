@@ -140,6 +140,15 @@ async function main() {
     console.log('Nenhum Story pendente nesta janela. Encerrando.');
     return;
   }
+  // Respiro automático se a Meta retornou "API access blocked" recentemente (evita martelar API a cada 15 min)
+  if (state.last_error && /API access blocked|"code":200/i.test(state.last_error.error || '') && state.last_error.at) {
+    const elapsedMin = (now - Date.parse(state.last_error.at)) / 60000;
+    const cooldownMin = Number(process.env.BLOCK_COOLDOWN_MINUTES || 180);
+    if (elapsedMin >= 0 && elapsedMin < cooldownMin) {
+      console.log(`Em pausa protetiva (${Math.round(elapsedMin)}/${cooldownMin} min) após bloqueio temporário da Meta (code 200). Tentará novamente automaticamente após o intervalo.`);
+      return;
+    }
+  }
   if (!ACCESS_TOKEN || !IMAGE_BASE_URL) throw new Error('Defina IG_ACCESS_TOKEN e IMAGE_BASE_URL nos Secrets/Variables do repositório.');
 
   let sent = 0;
