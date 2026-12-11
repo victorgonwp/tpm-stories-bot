@@ -148,6 +148,7 @@ async function main() {
     const key = `${item.date}_${item.time}_${item.id}`;
     try {
       state.published[key] = await publishStory(item.id);
+      delete state.last_error;
       saveState(state);
       sent++;
       if (i < due.length - 1) {
@@ -155,7 +156,10 @@ async function main() {
         await sleep(10000);
       }
     } catch (err) {
-      console.error(`✗ Erro em ${key}: ${err.message}`);
+      const safeMsg = String(err.message || err).replace(/access_token=[^&\s"']+/gi, 'access_token=***');
+      console.error(`✗ Erro em ${key}: ${safeMsg}`);
+      state.last_error = { at: new Date().toISOString(), key, error: safeMsg };
+      saveState(state);
     }
   }
   console.log(`Rodada finalizada. Enviados agora: ${sent}/${due.length}.`);
