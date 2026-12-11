@@ -86,7 +86,7 @@ async function waitContainer(creationId, maxAttempts = 14) {
 
 async function publishStory(storyId) {
   const uid = await resolveUserId();
-  const imageUrl = `${IMAGE_BASE_URL}/${encodeURIComponent(storyId)}.jpg`;
+  const imageUrl = `${IMAGE_BASE_URL}/${encodeURIComponent(storyId)}.jpg?v=${Date.now()}`;
   const head = await fetch(imageUrl, { method: 'HEAD' });
   if (!head.ok) throw new Error(`Imagem inacessível (${head.status}): ${imageUrl}`);
 
@@ -149,8 +149,8 @@ async function main() {
       saveState(state);
       sent++;
       if (i < due.length - 1) {
-        console.log('Aguardando 35s para preservar a ordem da sequência...');
-        await sleep(35000);
+        console.log('Aguardando 10s para preservar a ordem da sequência...');
+        await sleep(10000);
       }
     } catch (err) {
       console.error(`✗ Erro em ${key}: ${err.message}`);
