@@ -257,8 +257,8 @@
     }
   },
   "last_error": {
-    "at": "2026-12-12T16:15:21.775Z",
+    "at": "2026-12-12T17:15:30.545Z",
     "key": "2026-12-12_13:00_S30_Capilar_Capa",
-    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aa8lq2hNruP3KTd_191kUHi\"}}"
+    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AziWzcOGEzN_pQr6sIuj3ry\"}}"
   }
 }
