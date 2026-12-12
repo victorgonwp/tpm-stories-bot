@@ -257,8 +257,8 @@
     }
   },
   "last_error": {
-    "at": "2026-12-11T23:00:37.546Z",
+    "at": "2026-12-12T00:15:31.615Z",
     "key": "2026-12-11_20:00_S07_Valores_Noturna_Escura",
-    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXqxAOf2rwPiOMfxf_KTK0d\"}}"
+    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWvoRIxNBdr2rgk6IybbVr0\"}}"
   }
 }
