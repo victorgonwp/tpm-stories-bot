@@ -257,8 +257,8 @@
     }
   },
   "last_error": {
-    "at": "2026-12-12T19:45:23.578Z",
+    "at": "2026-12-12T20:45:29.743Z",
     "key": "2026-12-12_16:00_S49_ASCE_Diferencial",
-    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AhVhtoPeTJhsx1_8W7fG0ow\"}}"
+    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aks7pJ0rOJRjIaz2oemI9eo\"}}"
   }
 }
