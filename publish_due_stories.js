@@ -169,6 +169,10 @@ async function main() {
       console.error(`✗ Erro em ${key}: ${safeMsg}`);
       state.last_error = { at: new Date().toISOString(), key, error: safeMsg };
       saveState(state);
+      if (/API access blocked|"code":200/i.test(safeMsg)) {
+        console.log('Bloqueio temporário da Meta (code 200) detectado — interrompendo o lote na 1ª tentativa para proteger a conta.');
+        break;
+      }
     }
   }
   console.log(`Rodada finalizada. Enviados agora: ${sent}/${due.length}.`);
