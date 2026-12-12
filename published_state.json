@@ -257,8 +257,8 @@
     }
   },
   "last_error": {
-    "at": "2026-12-12T01:30:26.772Z",
+    "at": "2026-12-12T02:30:35.667Z",
     "key": "2026-12-11_21:45_S35_Duvida_Direct",
-    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGX6pLLJRV5f22bIJUzWl6W\"}}"
+    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIEDt4GY9hXEkvGl0iRhn_u\"}}"
   }
 }
