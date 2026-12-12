@@ -257,8 +257,8 @@
     }
   },
   "last_error": {
-    "at": "2026-12-12T11:30:36.132Z",
+    "at": "2026-12-12T12:45:21.729Z",
     "key": "2026-12-12_08:30_S08_Valores_Foto_Bancada",
-    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AqnkXBmgdfPqTONCzB-Op2e\"}}"
+    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AthgptTgFCe8z2lNKrifThy\"}}"
   }
 }
