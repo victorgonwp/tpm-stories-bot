@@ -257,8 +257,8 @@
     }
   },
   "last_error": {
-    "at": "2026-12-12T22:00:28.784Z",
-    "key": "2026-12-12_16:30_S51_Micro_Colageno400",
-    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7EkSMEOTmIY7-2DdFLZ5DC\"}}"
+    "at": "2026-12-12T23:00:32.751Z",
+    "key": "2026-12-12_18:30_S38_FAQ_Pagamento",
+    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aadg4z8YdBM0zIdo1EM9rmC\"}}"
   }
 }
