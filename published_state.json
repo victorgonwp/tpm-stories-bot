@@ -257,8 +257,8 @@
     }
   },
   "last_error": {
-    "at": "2026-12-12T13:45:28.370Z",
-    "key": "2026-12-12_08:30_S08_Valores_Foto_Bancada",
-    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5B7EXmn3N6Y3yyEVwmosgA\"}}"
+    "at": "2026-12-12T15:00:32.537Z",
+    "key": "2026-12-12_09:01_S19_Labios_OQueEsperar",
+    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AoTIkf5K1T6UxXIT9TeFJm6\"}}"
   }
 }
