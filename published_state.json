@@ -257,8 +257,8 @@
     }
   },
   "last_error": {
-    "at": "2026-12-13T00:15:21.429Z",
-    "key": "2026-12-12_18:30_S38_FAQ_Pagamento",
-    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtdRh_1RIqWhQrTlFJXCN9v\"}}"
+    "at": "2026-12-13T21:00:32.892Z",
+    "key": "2026-12-13_17:00_S37_FAQ_QualPrimeiro",
+    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"ADoukVZ5s5H4Eg9RBO7PIKS\"}}"
   }
 }
