@@ -136,6 +136,13 @@ async function main() {
     return;
   }
 
+  // Pausa de segurança de 48h solicitada pelo Victor — zera chamadas à Meta até 13/12 às 18:00 BRT e retoma automaticamente depois
+  const PAUSE_UNTIL_ISO = '2026-12-13T18:00:00-03:00';
+  if (now < Date.parse(PAUSE_UNTIL_ISO)) {
+    console.log(`Robô pausado em cooldown até ${PAUSE_UNTIL_ISO} (retoma automaticamente em 13/12 às 18:00 BRT). Zero chamadas enviadas à Meta.`);
+    return;
+  }
+
   if (!due.length) {
     console.log('Nenhum Story pendente nesta janela. Encerrando.');
     return;
