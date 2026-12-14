@@ -257,8 +257,8 @@
     }
   },
   "last_error": {
-    "at": "2026-12-14T00:30:27.710Z",
-    "key": "2026-12-13_19:30_S40_FAQ_EnderecoHorarios",
-    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AyPO3TKt-QTTF6JkpO-zNe_\"}}"
+    "at": "2026-12-14T01:45:23.199Z",
+    "key": "2026-12-13_21:30_S07_Valores_Noturna_Escura",
+    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKLLiqdm-DsfY4Yii7e527k\"}}"
   }
 }
