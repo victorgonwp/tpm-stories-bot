@@ -318,6 +318,62 @@
     "2026-12-14_21:45_S36_Escolha_Direct": {
       "via": "meta_business_suite",
       "scheduled_at": "2026-12-14T13:09:55.264Z"
+    },
+    "2026-12-15_08:00_S44_Fase_JanelaToxina": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-15_08:01_S11_Toxina_Capa": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-15_08:02_S12_Toxina_3Regioes": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-15_08:03_S13_Toxina_PrazoNatal": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-15_08:04_S14_Toxina_Naturalidade": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-15_10:00_S09_Valores_Blush_Suave": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-15_13:00_S18_Labios_Capa": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-15_13:01_S19_Labios_OQueEsperar": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-15_13:02_S20_Labios_JanelaNatal": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-15_13:03_S21_Labios_1mlNatural": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-15_16:00_S49_ASCE_Diferencial": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-15_18:00_S16_Toxina_CuidadosPos": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-15_20:00_S07_Valores_Noturna_Escura": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-15_21:45_S17_Toxina_CTA_Direct": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T19:34:58.922Z"
     }
   },
   "last_error": {
