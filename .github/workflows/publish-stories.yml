@@ -13,6 +13,7 @@ on:
         options:
           - run
           - dry-run
+          - probe
           - test-one
       story_id:
         description: 'ID do Story (usado apenas em test-one, ex.: S05_Valores_Classica_Salvia)'

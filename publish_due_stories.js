@@ -85,6 +85,17 @@ async function waitContainer(creationId, maxAttempts = 14) {
   throw new Error(`Timeout aguardando container ${creationId} (ultimo status=${lastStatus})`);
 }
 
+async function probeMediaEndpoint(storyId = 'S08_Valores_Foto_Bancada') {
+  const uid = await resolveUserId();
+  const imageUrl = `${IMAGE_BASE_URL}/${encodeURIComponent(storyId)}.jpg?v=${Date.now()}`;
+  const head = await fetch(imageUrl, { method: 'HEAD' });
+  if (!head.ok) throw new Error(`Imagem inacessível (${head.status}): ${imageUrl}`);
+  console.log(`→ Probe silencioso em POST ${uid}/media (SEM chamar media_publish): ${storyId}`);
+  const created = await apiPost(`${uid}/media`, { media_type: 'STORIES', image_url: imageUrl });
+  console.log(`✓ PROBE OK (nada publicado no perfil): container ${created.id} criado — API desbloqueada!`);
+  return { at: new Date().toISOString(), ok: true, story_id: storyId, creation_id: created.id };
+}
+
 async function publishStory(storyId) {
   const uid = await resolveUserId();
   const imageUrl = `${IMAGE_BASE_URL}/${encodeURIComponent(storyId)}.jpg?v=${Date.now()}`;
@@ -107,6 +118,24 @@ async function main() {
   if (mode === '--test-one' || mode === 'test-one') {
     if (!ACCESS_TOKEN || !IMAGE_BASE_URL) throw new Error('Defina IG_ACCESS_TOKEN e IMAGE_BASE_URL');
     await publishStory(testId || 'S41_Fase_PreAbertura');
+    return;
+  }
+
+  if (mode === '--probe' || mode === 'probe') {
+    if (!ACCESS_TOKEN || !IMAGE_BASE_URL) throw new Error('Defina IG_ACCESS_TOKEN e IMAGE_BASE_URL');
+    const st = loadState();
+    try {
+      st.last_probe = await probeMediaEndpoint(testId || 'S08_Valores_Foto_Bancada');
+      delete st.last_error;
+      saveState(st);
+    } catch (err) {
+      const safeMsg = String(err.message || err).replace(/access_token=[^&\s"']+/gi, 'access_token=***');
+      console.error(`✗ Probe falhou: ${safeMsg}`);
+      st.last_probe = { at: new Date().toISOString(), ok: false, error: safeMsg };
+      st.last_error = { at: new Date().toISOString(), key: 'manual_probe', error: safeMsg };
+      saveState(st);
+      process.exitCode = 1;
+    }
     return;
   }
 
@@ -136,10 +165,34 @@ async function main() {
     return;
   }
 
-  // Pausa de segurança de 48h solicitada pelo Victor — zera chamadas à Meta até 13/12 às 18:00 BRT e retoma automaticamente depois
-  const PAUSE_UNTIL_ISO = '2026-12-13T18:00:00-03:00';
+  // Pausa até 18/12 00:00 BRT (14/12 a 17/12 agendados via Meta Business Suite para garantir 100% dos Stories).
+  // Executa 1 teste silencioso (POST /media sem publicar) em 14/12 >= 20h (~72h) e, se ainda travado, outro em 17/12 >= 20h.
+  const PAUSE_UNTIL_ISO = '2026-12-18T00:00:00-03:00';
+  const PROBE1_ISO = '2026-12-14T20:00:00-03:00';
+  const PROBE2_ISO = '2026-12-17T20:00:00-03:00';
   if (now < Date.parse(PAUSE_UNTIL_ISO)) {
-    console.log(`Robô pausado em cooldown até ${PAUSE_UNTIL_ISO} (retoma automaticamente em 13/12 às 18:00 BRT). Zero chamadas enviadas à Meta.`);
+    const needProbe1 = now >= Date.parse(PROBE1_ISO) && !state.probe_14dez;
+    const needProbe2 = now >= Date.parse(PROBE2_ISO) && !state.probe_17dez && (!state.probe_14dez || !state.probe_14dez.ok);
+    if (needProbe1 || needProbe2) {
+      const probeKey = needProbe1 ? 'probe_14dez' : 'probe_17dez';
+      console.log(`Executando teste silencioso único (${probeKey}) em POST /media SEM publicar Story no perfil...`);
+      try {
+        if (!ACCESS_TOKEN || !IMAGE_BASE_URL) throw new Error('Defina IG_ACCESS_TOKEN e IMAGE_BASE_URL');
+        state[probeKey] = await probeMediaEndpoint('S08_Valores_Foto_Bancada');
+        delete state.last_error;
+        saveState(state);
+        console.log(`✓ ${probeKey} OK! API liberada. Retomada automática em ${PAUSE_UNTIL_ISO}.`);
+      } catch (err) {
+        const safeMsg = String(err.message || err).replace(/access_token=[^&\s"']+/gi, 'access_token=***');
+        console.error(`✗ ${probeKey} ainda bloqueado: ${safeMsg}`);
+        state[probeKey] = { at: new Date().toISOString(), ok: false, error: safeMsg };
+        state.last_error = { at: new Date().toISOString(), key: probeKey, error: safeMsg };
+        saveState(state);
+        console.log(`Mantendo pausa segura até ${PAUSE_UNTIL_ISO} sem martelar a API.`);
+      }
+      return;
+    }
+    console.log(`Robô pausado até ${PAUSE_UNTIL_ISO} (14/12 a 17/12 agendados no Meta Business Suite). Zero chamadas enviadas à Meta.`);
     return;
   }
 
