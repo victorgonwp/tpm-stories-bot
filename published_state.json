@@ -254,6 +254,34 @@
       "creation_id": "18107366192410405",
       "media_id": "18156557365518102",
       "published_at": "2026-12-11T18:30:37.696Z"
+    },
+    "2026-12-14_08:00_S43_Fase_ComecamosHoje": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T04:16:39.237Z"
+    },
+    "2026-12-14_08:01_S44_Fase_JanelaToxina": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T04:16:39.237Z"
+    },
+    "2026-12-14_08:02_S30_Capilar_Capa": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T04:16:39.237Z"
+    },
+    "2026-12-14_08:03_S31_Capilar_Unissex": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T04:16:39.237Z"
+    },
+    "2026-12-14_08:04_S32_Capilar_21Dias": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T04:16:39.237Z"
+    },
+    "2026-12-14_08:05_S33_Capilar_ValorDirect": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T04:16:39.237Z"
+    },
+    "2026-12-14_10:00_S06_Valores_Clara_OffWhite": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T04:16:39.237Z"
     }
   },
   "last_error": {
