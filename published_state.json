@@ -282,6 +282,42 @@
     "2026-12-14_10:00_S06_Valores_Clara_OffWhite": {
       "via": "meta_business_suite",
       "scheduled_at": "2026-12-14T04:16:39.237Z"
+    },
+    "2026-12-14_13:00_S24_Micro_Capa": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T13:09:55.264Z"
+    },
+    "2026-12-14_13:01_S25_Micro_Face": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T13:09:55.264Z"
+    },
+    "2026-12-14_13:02_S26_Micro_Sobrancelha": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T13:09:55.264Z"
+    },
+    "2026-12-14_13:03_S27_Micro_OQueSaoExossomos": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T13:09:55.264Z"
+    },
+    "2026-12-14_16:00_S15_Toxina_ValorDireto": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T13:09:55.264Z"
+    },
+    "2026-12-14_16:30_S51_Micro_Colageno400": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T13:09:55.264Z"
+    },
+    "2026-12-14_18:00_S50_ASCE_BarbaSobrancelha": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T13:09:55.264Z"
+    },
+    "2026-12-14_20:00_S08_Valores_Foto_Bancada": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T13:09:55.264Z"
+    },
+    "2026-12-14_21:45_S36_Escolha_Direct": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T13:09:55.264Z"
     }
   },
   "last_error": {
