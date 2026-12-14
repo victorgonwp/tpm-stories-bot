@@ -374,6 +374,66 @@
     "2026-12-15_21:45_S17_Toxina_CTA_Direct": {
       "via": "meta_business_suite",
       "scheduled_at": "2026-12-14T19:34:58.922Z"
+    },
+    "2026-12-16_08:00_S15_Toxina_ValorDireto": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_08:30_S01_Sobre_BemVinda": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_08:31_S02_Sobre_EtapaDezembro": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_08:32_S03_Sobre_EspacoJaneiro": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_08:33_S04_Sobre_Endereco": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_10:30_S05_Valores_Classica_Salvia": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_13:00_S30_Capilar_Capa": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_13:01_S31_Capilar_Unissex": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_13:02_S32_Capilar_21Dias": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_13:03_S33_Capilar_ValorDirect": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_16:00_S28_Micro_PosSessao": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_16:30_S51_Micro_Colageno400": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_18:00_S39_FAQ_PrimeiraVez": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_20:00_S48_Fase_VemAiJaneiro": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
+    },
+    "2026-12-16_21:45_S35_Duvida_Direct": {
+      "via": "meta_business_suite",
+      "scheduled_at": "2026-12-14T20:36:30.032Z"
     }
   },
   "last_error": {
