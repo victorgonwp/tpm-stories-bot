@@ -165,16 +165,16 @@ async function main() {
     return;
   }
 
-  // Pausa até 18/12 00:00 BRT (14/12 a 17/12 agendados via Meta Business Suite para garantir 100% dos Stories).
-  // Executa 1 teste silencioso (POST /media sem publicar) em 14/12 >= 20h (~72h) e, se ainda travado, outro em 17/12 >= 20h.
-  const PAUSE_UNTIL_ISO = '2026-12-18T00:00:00-03:00';
-  const PROBE1_ISO = '2026-12-14T20:00:00-03:00';
-  const PROBE2_ISO = '2026-12-17T20:00:00-03:00';
+  // Pausa até 22/12 00:00 BRT (14/12 a 21/12 agendados via Meta Business Suite para garantir 100% dos Stories sem duplicação).
+  // Executa 1 teste silencioso (POST /media sem publicar) em 17/12 >= 20h e, se ainda travado, outro em 21/12 >= 20h antes da retomada de 22/12.
+  const PAUSE_UNTIL_ISO = '2026-12-22T00:00:00-03:00';
+  const PROBE1_ISO = '2026-12-17T20:00:00-03:00';
+  const PROBE2_ISO = '2026-12-21T20:00:00-03:00';
   if (now < Date.parse(PAUSE_UNTIL_ISO)) {
-    const needProbe1 = now >= Date.parse(PROBE1_ISO) && !state.probe_14dez;
-    const needProbe2 = now >= Date.parse(PROBE2_ISO) && !state.probe_17dez && (!state.probe_14dez || !state.probe_14dez.ok);
+    const needProbe1 = now >= Date.parse(PROBE1_ISO) && !state.probe_17dez;
+    const needProbe2 = now >= Date.parse(PROBE2_ISO) && !state.probe_21dez && (!state.probe_17dez || !state.probe_17dez.ok);
     if (needProbe1 || needProbe2) {
-      const probeKey = needProbe1 ? 'probe_14dez' : 'probe_17dez';
+      const probeKey = needProbe1 ? 'probe_17dez' : 'probe_21dez';
       console.log(`Executando teste silencioso único (${probeKey}) em POST /media SEM publicar Story no perfil...`);
       try {
         if (!ACCESS_TOKEN || !IMAGE_BASE_URL) throw new Error('Defina IG_ACCESS_TOKEN e IMAGE_BASE_URL');
@@ -192,7 +192,7 @@ async function main() {
       }
       return;
     }
-    console.log(`Robô pausado até ${PAUSE_UNTIL_ISO} (14/12 a 17/12 agendados no Meta Business Suite). Zero chamadas enviadas à Meta.`);
+    console.log(`Robô pausado até ${PAUSE_UNTIL_ISO} (14/12 a 21/12 agendados no Meta Business Suite). Zero chamadas enviadas à Meta.`);
     return;
   }
 
