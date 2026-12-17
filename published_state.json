@@ -829,13 +829,18 @@
     }
   },
   "last_error": {
-    "at": "2026-12-14T23:00:33.031Z",
-    "key": "probe_14dez",
-    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"A-8LcPdv_bZuGPEWGLCkmkn\"}}"
+    "at": "2026-12-17T12:00:37.041Z",
+    "key": "probe_17dez",
+    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"A79OqLDvPYn7HLv4cJ_Ct2o\"}}"
   },
   "probe_14dez": {
     "at": "2026-12-14T23:00:33.031Z",
     "ok": false,
     "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"A-8LcPdv_bZuGPEWGLCkmkn\"}}"
+  },
+  "probe_17dez": {
+    "at": "2026-12-17T12:00:37.041Z",
+    "ok": false,
+    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"A79OqLDvPYn7HLv4cJ_Ct2o\"}}"
   }
 }
