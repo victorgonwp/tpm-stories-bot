@@ -85,7 +85,7 @@ async function waitContainer(creationId, maxAttempts = 14) {
   throw new Error(`Timeout aguardando container ${creationId} (ultimo status=${lastStatus})`);
 }
 
-async function probeMediaEndpoint(storyId = 'S08_Valores_Foto_Bancada') {
+async function probeMediaEndpoint(storyId = 'C08_Lidiane_Toxina_3Regioes590') {
   const uid = await resolveUserId();
   const imageUrl = `${IMAGE_BASE_URL}/${encodeURIComponent(storyId)}.jpg?v=${Date.now()}`;
   const head = await fetch(imageUrl, { method: 'HEAD' });
@@ -117,7 +117,7 @@ async function main() {
 
   if (mode === '--test-one' || mode === 'test-one') {
     if (!ACCESS_TOKEN || !IMAGE_BASE_URL) throw new Error('Defina IG_ACCESS_TOKEN e IMAGE_BASE_URL');
-    await publishStory(testId || 'S41_Fase_PreAbertura');
+    await publishStory(testId || 'C08_Lidiane_Toxina_3Regioes590');
     return;
   }
 
@@ -125,7 +125,7 @@ async function main() {
     if (!ACCESS_TOKEN || !IMAGE_BASE_URL) throw new Error('Defina IG_ACCESS_TOKEN e IMAGE_BASE_URL');
     const st = loadState();
     try {
-      st.last_probe = await probeMediaEndpoint(testId || 'S08_Valores_Foto_Bancada');
+      st.last_probe = await probeMediaEndpoint(testId || 'C08_Lidiane_Toxina_3Regioes590');
       delete st.last_error;
       saveState(st);
     } catch (err) {
@@ -178,7 +178,7 @@ async function main() {
       console.log(`Executando teste silencioso único (${probeKey}) em POST /media SEM publicar Story no perfil...`);
       try {
         if (!ACCESS_TOKEN || !IMAGE_BASE_URL) throw new Error('Defina IG_ACCESS_TOKEN e IMAGE_BASE_URL');
-        state[probeKey] = await probeMediaEndpoint('S08_Valores_Foto_Bancada');
+        state[probeKey] = await probeMediaEndpoint('C08_Lidiane_Toxina_3Regioes590');
         delete state.last_error;
         saveState(state);
         console.log(`✓ ${probeKey} OK! API liberada. Retomada automática em ${PAUSE_UNTIL_ISO}.`);
