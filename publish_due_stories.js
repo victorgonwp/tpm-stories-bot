@@ -165,9 +165,9 @@ async function main() {
     return;
   }
 
-  // Pausa até 22/12 00:00 BRT (14/12 a 21/12 agendados via Meta Business Suite para garantir 100% dos Stories sem duplicação).
+  // Pausa até 24/12 00:00 BRT (14/12 a 23/12 agendados via Meta Business Suite para garantir 100% dos Stories sem duplicação).
   // Executa 1 teste silencioso (POST /media sem publicar) em 17/12 >= 08h e, se ainda travado, outro em 21/12 >= 20h antes da retomada de 22/12.
-  const PAUSE_UNTIL_ISO = '2026-12-22T00:00:00-03:00';
+  const PAUSE_UNTIL_ISO = '2026-12-24T00:00:00-03:00';
   const PROBE1_ISO = '2026-12-17T08:00:00-03:00';
   const PROBE2_ISO = '2026-12-21T20:00:00-03:00';
   if (now < Date.parse(PAUSE_UNTIL_ISO)) {
@@ -192,7 +192,7 @@ async function main() {
       }
       return;
     }
-    console.log(`Robô pausado até ${PAUSE_UNTIL_ISO} (14/12 a 21/12 agendados no Meta Business Suite). Zero chamadas enviadas à Meta.`);
+    console.log(`Robô pausado até ${PAUSE_UNTIL_ISO} (14/12 a 23/12 agendados no Meta Business Suite). Zero chamadas enviadas à Meta.`);
     return;
   }
 

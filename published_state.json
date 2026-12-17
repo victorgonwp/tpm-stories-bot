@@ -826,6 +826,102 @@
     "2026-12-21_22:00_S36_Escolha_Direct": {
       "method": "meta_business_suite_manual",
       "marked_at": "2026-12-16T18:20:57.268Z"
+    },
+    "2026-12-22_08:00_S45_Fase_UltimosDiasNatal": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-22_08:01_S18_Labios_Capa": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-22_08:02_S19_Labios_OQueEsperar": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-22_08:03_S20_Labios_JanelaNatal": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-22_08:04_S21_Labios_1mlNatural": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-22_10:00_S08_Valores_Foto_Bancada": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-22_12:30_S49_ASCE_Diferencial": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-22_15:00_S29_Micro_ValorDirect": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-22_16:30_S51_Micro_Colageno400": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-22_17:30_S10_Agenda_ComoAgendar": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-22_20:00_S06_Valores_Clara_OffWhite": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-22_21:45_S35_Duvida_Direct": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-23_08:00_S09_Valores_Blush_Suave": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-23_08:30_S24_Micro_Capa": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-23_08:31_S25_Micro_Face": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-23_08:32_S26_Micro_Sobrancelha": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-23_08:33_S27_Micro_OQueSaoExossomos": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-23_13:00_S30_Capilar_Capa": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-23_13:01_S31_Capilar_Unissex": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-23_13:02_S32_Capilar_21Dias": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-23_13:03_S33_Capilar_ValorDirect": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-23_16:00_S28_Micro_PosSessao": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-23_18:30_S15_Toxina_ValorDireto": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
+    },
+    "2026-12-23_20:30_S48_Fase_VemAiJaneiro": {
+      "method": "meta_business_suite_manual",
+      "marked_at": "2026-12-17T21:59:52.924Z"
     }
   },
   "last_error": {
