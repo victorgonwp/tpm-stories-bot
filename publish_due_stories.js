@@ -165,36 +165,8 @@ async function main() {
     return;
   }
 
-  // Pausa até 24/12 00:00 BRT (14/12 a 23/12 agendados via Meta Business Suite para garantir 100% dos Stories sem duplicação).
-  // Executa 1 teste silencioso (POST /media sem publicar) em 17/12 >= 08h e, se ainda travado, outro em 21/12 >= 20h antes da retomada de 22/12.
-  const PAUSE_UNTIL_ISO = '2026-12-24T00:00:00-03:00';
-  const PROBE1_ISO = '2026-12-17T08:00:00-03:00';
-  const PROBE2_ISO = '2026-12-21T20:00:00-03:00';
-  if (now < Date.parse(PAUSE_UNTIL_ISO)) {
-    const needProbe1 = now >= Date.parse(PROBE1_ISO) && !state.probe_17dez;
-    const needProbe2 = now >= Date.parse(PROBE2_ISO) && !state.probe_21dez && (!state.probe_17dez || !state.probe_17dez.ok);
-    if (needProbe1 || needProbe2) {
-      const probeKey = needProbe1 ? 'probe_17dez' : 'probe_21dez';
-      console.log(`Executando teste silencioso único (${probeKey}) em POST /media SEM publicar Story no perfil...`);
-      try {
-        if (!ACCESS_TOKEN || !IMAGE_BASE_URL) throw new Error('Defina IG_ACCESS_TOKEN e IMAGE_BASE_URL');
-        state[probeKey] = await probeMediaEndpoint('C08_Lidiane_Toxina_3Regioes590');
-        delete state.last_error;
-        saveState(state);
-        console.log(`✓ ${probeKey} OK! API liberada. Retomada automática em ${PAUSE_UNTIL_ISO}.`);
-      } catch (err) {
-        const safeMsg = String(err.message || err).replace(/access_token=[^&\s"']+/gi, 'access_token=***');
-        console.error(`✗ ${probeKey} ainda bloqueado: ${safeMsg}`);
-        state[probeKey] = { at: new Date().toISOString(), ok: false, error: safeMsg };
-        state.last_error = { at: new Date().toISOString(), key: probeKey, error: safeMsg };
-        saveState(state);
-        console.log(`Mantendo pausa segura até ${PAUSE_UNTIL_ISO} sem martelar a API.`);
-      }
-      return;
-    }
-    console.log(`Robô pausado até ${PAUSE_UNTIL_ISO} (14/12 a 23/12 agendados no Meta Business Suite). Zero chamadas enviadas à Meta.`);
-    return;
-  }
+  // Retomada automática ativa (API desbloqueada via token renovado em 19/12 — PROBE OK).
+  // Ritmo enxuto: 3 a 4 Stories/dia (máx. 1 Aplicando/dia) até 31/12, 100% automático.
 
   if (!due.length) {
     console.log('Nenhum Story pendente nesta janela. Encerrando.');
