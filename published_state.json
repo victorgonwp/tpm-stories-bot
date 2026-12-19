@@ -612,11 +612,6 @@
       "marked_at": "2026-12-16T18:20:57.268Z"
     }
   },
-  "last_error": {
-    "at": "2026-12-19T17:16:31.737Z",
-    "key": "manual_probe",
-    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AG3g3ldax9AnzubbB-LNcqw\"}}"
-  },
   "probe_14dez": {
     "at": "2026-12-14T23:00:33.031Z",
     "ok": false,
@@ -628,8 +623,9 @@
     "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"A79OqLDvPYn7HLv4cJ_Ct2o\"}}"
   },
   "last_probe": {
-    "at": "2026-12-19T17:16:31.737Z",
-    "ok": false,
-    "error": "POST 17841442312130338/media (400): {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"fbtrace_id\":\"AG3g3ldax9AnzubbB-LNcqw\"}}"
+    "at": "2026-12-19T18:34:23.887Z",
+    "ok": true,
+    "story_id": "C08_Lidiane_Toxina_3Regioes590",
+    "creation_id": "18108928964410405"
   }
 }
