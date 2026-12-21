@@ -667,5 +667,11 @@
     "ok": true,
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
+  },
+  "claimed": {
+    "2026-12-21_09:00_C13_Lidiane_Toxina_ClinicaBancada": {
+      "claimed_at": "2026-12-21T12:00:37.208Z",
+      "run_id": "50795845698"
+    }
   }
 }
