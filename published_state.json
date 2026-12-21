@@ -655,6 +655,11 @@
       "creation_id": "18109234073410405",
       "media_id": "18005480910020514",
       "published_at": "2026-12-21T12:00:53.045Z"
+    },
+    "2026-12-21_13:00_E13_Lidiane_Micro_PorosMarcasAcne": {
+      "creation_id": "18109268414410405",
+      "media_id": "18131597536910563",
+      "published_at": "2026-12-21T16:00:51.465Z"
     }
   },
   "probe_14dez": {
@@ -673,10 +678,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-21_13:00_E13_Lidiane_Micro_PorosMarcasAcne": {
-      "claimed_at": "2026-12-21T16:00:37.350Z",
-      "run_id": "50840600932"
-    }
-  }
+  "claimed": {}
 }
