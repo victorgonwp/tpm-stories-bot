@@ -650,6 +650,11 @@
       "creation_id": "18109156727410405",
       "media_id": "17972265072220268",
       "published_at": "2026-12-20T23:16:14.406Z"
+    },
+    "2026-12-21_09:00_C13_Lidiane_Toxina_ClinicaBancada": {
+      "creation_id": "18109234073410405",
+      "media_id": "18005480910020514",
+      "published_at": "2026-12-21T12:00:53.045Z"
     }
   },
   "probe_14dez": {
@@ -668,10 +673,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-21_09:00_C13_Lidiane_Toxina_ClinicaBancada": {
-      "claimed_at": "2026-12-21T12:00:37.208Z",
-      "run_id": "50795845698"
-    }
-  }
+  "claimed": {}
 }
