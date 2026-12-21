@@ -6,6 +6,7 @@
  */
 const fs = require('fs');
 const path = require('path');
+const { execFileSync } = require('child_process');
 
 const DIR = __dirname;
 const SCHEDULE_PATH = path.join(DIR, 'schedule_dezembro.json');
@@ -19,17 +20,77 @@ const HOST = (process.env.IG_API_HOST || '').trim() || (ACCESS_TOKEN.startsWith(
 const IMAGE_BASE_URL = (process.env.IMAGE_BASE_URL || '').trim().replace(/\/+$/, '');
 const LOOKBACK_MIN = Number(process.env.LOOKBACK_MINUTES || 120);
 const LOOKAHEAD_MIN = Number(process.env.LOOKAHEAD_MINUTES || 6);
+const USE_GIT_LOCK = process.env.USE_GIT_LOCK === 'true';
 const TZ_OFFSET = '-03:00'; // America/Sao_Paulo
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
+function gitRun(args) {
+  return execFileSync('git', args, { cwd: DIR, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
+}
+
 function loadState() {
-  if (!fs.existsSync(STATE_PATH)) return { published: {} };
-  return JSON.parse(fs.readFileSync(STATE_PATH, 'utf8'));
+  const base = fs.existsSync(STATE_PATH) ? JSON.parse(fs.readFileSync(STATE_PATH, 'utf8')) : {};
+  if (!base.published) base.published = {};
+  if (!base.claimed) base.claimed = {};
+  return base;
 }
 
 function saveState(state) {
   fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n', 'utf8');
+}
+
+/**
+ * Trava atômica pré-publicação (Compare-And-Swap via git push fast-forward):
+ * Reserva o Story no GitHub ANTES de chamar a API do Instagram.
+ * Se outro runner já reservou/publicou, o git push é rejeitado pelo servidor
+ * e o script aborta com 0 chamadas à Meta (matematicamente impossível duplicar).
+ */
+function acquireGitLock(state, key, storyId) {
+  if (!USE_GIT_LOCK) return { ok: true, alreadyHandled: false };
+  state.claimed[key] = {
+    claimed_at: new Date().toISOString(),
+    run_id: process.env.GITHUB_RUN_ID || 'local',
+  };
+  saveState(state);
+  try {
+    gitRun(['add', 'published_state.json']);
+    gitRun(['commit', '-m', `lock: reservar ${storyId}`]);
+    gitRun(['push', 'origin', 'main']);
+    console.log(`🔒 Trava atômica confirmada no GitHub para ${key}`);
+    return { ok: true, alreadyHandled: false };
+  } catch (err) {
+    console.warn(`⚠️ Trava atômica rejeitada pelo remoto para ${key}: ${(err.stderr || err.message || '').toString().trim().slice(0, 200)}`);
+    try {
+      gitRun(['fetch', 'origin', 'main']);
+      gitRun(['reset', '--hard', 'origin/main']);
+    } catch {}
+    const fresh = loadState();
+    const handled = Boolean(fresh.published[key] || fresh.claimed[key]);
+    if (handled) {
+      console.log(`✓ Confirmado após sync: ${key} já foi reservado/publicado por outra execução. Abortando sem duplicar.`);
+    }
+    return { ok: false, alreadyHandled: handled };
+  }
+}
+
+async function pushStateWithRetry(commitMsg) {
+  if (!USE_GIT_LOCK) return;
+  const dirty = gitRun(['status', '--porcelain', 'published_state.json']);
+  if (!dirty) return;
+  gitRun(['add', 'published_state.json']);
+  gitRun(['commit', '-m', commitMsg]);
+  for (let i = 1; i <= 3; i++) {
+    try {
+      gitRun(['pull', '--rebase', 'origin', 'main']);
+      gitRun(['push', 'origin', 'main']);
+      return;
+    } catch (err) {
+      console.warn(`Tentativa ${i}/3 de salvar estado falhou: ${(err.stderr || err.message || '').toString().trim().slice(0, 160)}`);
+      if (i < 3) await sleep(3000);
+    }
+  }
+  throw new Error('Falha ao sincronizar published_state.json após 3 tentativas.');
 }
 
 async function apiGet(endpoint, params = {}) {
@@ -96,7 +157,7 @@ async function probeMediaEndpoint(storyId = 'C08_Lidiane_Toxina_3Regioes590') {
   return { at: new Date().toISOString(), ok: true, story_id: storyId, creation_id: created.id };
 }
 
-async function publishStory(storyId) {
+async function prepareStoryContainer(storyId) {
   const uid = await resolveUserId();
   const imageUrl = `${IMAGE_BASE_URL}/${encodeURIComponent(storyId)}.jpg?v=${Date.now()}`;
   const head = await fetch(imageUrl, { method: 'HEAD' });
@@ -106,9 +167,18 @@ async function publishStory(storyId) {
   const created = await apiPost(`${uid}/media`, { media_type: 'STORIES', image_url: imageUrl });
   await sleep(3000);
   await waitContainer(created.id);
-  const published = await apiPost(`${uid}/media_publish`, { creation_id: created.id });
+  return { uid, creationId: created.id };
+}
+
+async function finalizeStoryPublish(uid, creationId, storyId) {
+  const published = await apiPost(`${uid}/media_publish`, { creation_id: creationId });
   console.log(`✓ Publicado: ${storyId} (media_id=${published.id})`);
-  return { creation_id: created.id, media_id: published.id, published_at: new Date().toISOString() };
+  return { creation_id: creationId, media_id: published.id, published_at: new Date().toISOString() };
+}
+
+async function publishStory(storyId) {
+  const { uid, creationId } = await prepareStoryContainer(storyId);
+  return finalizeStoryPublish(uid, creationId, storyId);
 }
 
 async function main() {
@@ -147,17 +217,18 @@ async function main() {
 
   const due = sched.stories.filter(item => {
     const key = `${item.date}_${item.time}_${item.id}`;
-    if (state.published[key]) return false;
+    if (state.published[key] || state.claimed[key]) return false;
     const ts = Date.parse(`${item.date}T${item.time}:00${TZ_OFFSET}`);
     return ts <= (now + lookaheadMs) && (now - ts) <= lookbackMs;
   });
 
   const pending = sched.stories.filter(item => {
     const key = `${item.date}_${item.time}_${item.id}`;
-    return !state.published[key] && Date.parse(`${item.date}T${item.time}:00${TZ_OFFSET}`) > (now + lookaheadMs);
+    return !state.published[key] && !state.claimed[key] && Date.parse(`${item.date}T${item.time}:00${TZ_OFFSET}`) > (now + lookaheadMs);
   });
 
-  console.log(`BRT agora: ${new Date(now - 3 * 3600 * 1000).toISOString().replace('T', ' ').slice(0, 19)} | Publicados: ${Object.keys(state.published).length}/${sched.stories.length} | Na janela: ${due.length} | Futuros: ${pending.length}`);
+  const claimedCount = Object.keys(state.claimed).length;
+  console.log(`BRT agora: ${new Date(now - 3 * 3600 * 1000).toISOString().replace('T', ' ').slice(0, 19)} | Publicados: ${Object.keys(state.published).length}/${sched.stories.length} | Em trava: ${claimedCount} | Na janela: ${due.length} | Futuros: ${pending.length}`);
 
   if (mode === '--dry-run' || mode === 'dry-run') {
     console.log('Na janela:', due.map(d => `${d.date} ${d.time} ${d.id}`));
@@ -184,13 +255,45 @@ async function main() {
   if (!ACCESS_TOKEN || !IMAGE_BASE_URL) throw new Error('Defina IG_ACCESS_TOKEN e IMAGE_BASE_URL nos Secrets/Variables do repositório.');
 
   let sent = 0;
+  let failed = 0;
   for (let i = 0; i < due.length; i++) {
     const item = due[i];
     const key = `${item.date}_${item.time}_${item.id}`;
+
+    // FASE 1: Trava atômica no GitHub ANTES de chamar qualquer endpoint da Meta
+    const lock = acquireGitLock(state, key, item.id);
+    if (!lock.ok) {
+      if (lock.alreadyHandled) continue;
+      failed++;
+      break;
+    }
+
+    // FASE 2: Preparação reversível do container (nada publicado no perfil ainda)
+    let prep;
     try {
-      state.published[key] = await publishStory(item.id);
+      prep = await prepareStoryContainer(item.id);
+    } catch (err) {
+      const safeMsg = String(err.message || err).replace(/access_token=[^&\s"']+/gi, 'access_token=***');
+      console.error(`✗ Erro pré-publicação em ${key}: ${safeMsg}`);
+      delete state.claimed[key]; // Seguro liberar: media_publish NUNCA foi chamado
+      state.last_error = { at: new Date().toISOString(), key, error: safeMsg };
+      saveState(state);
+      try { await pushStateWithRetry(`chore: liberar trava após erro pré-publicação (${item.id})`); } catch {}
+      failed++;
+      if (/API access blocked|"code":200/i.test(safeMsg)) {
+        console.log('Bloqueio temporário da Meta (code 200) detectado — interrompendo o lote na 1ª tentativa para proteger a conta.');
+        break;
+      }
+      continue;
+    }
+
+    // FASE 3: Publicação efetiva (media_publish) — ponto sem retorno
+    try {
+      state.published[key] = await finalizeStoryPublish(prep.uid, prep.creationId, item.id);
+      delete state.claimed[key];
       delete state.last_error;
       saveState(state);
+      await pushStateWithRetry('chore: registrar stories publicados');
       sent++;
       if (i < due.length - 1) {
         console.log('Aguardando 10s para preservar a ordem da sequência...');
@@ -198,17 +301,18 @@ async function main() {
       }
     } catch (err) {
       const safeMsg = String(err.message || err).replace(/access_token=[^&\s"']+/gi, 'access_token=***');
-      console.error(`✗ Erro em ${key}: ${safeMsg}`);
+      console.error(`✗ Erro em media_publish (${key}): ${safeMsg}`);
+      // MANTÉM state.claimed[key] TRAVADO para nunca duplicar em caso de timeout ambíguo!
+      if (state.claimed[key]) state.claimed[key].ambiguous_error = safeMsg;
       state.last_error = { at: new Date().toISOString(), key, error: safeMsg };
       saveState(state);
-      if (/API access blocked|"code":200/i.test(safeMsg)) {
-        console.log('Bloqueio temporário da Meta (code 200) detectado — interrompendo o lote na 1ª tentativa para proteger a conta.');
-        break;
-      }
+      try { await pushStateWithRetry(`chore: manter trava após erro em media_publish (${item.id})`); } catch {}
+      failed++;
+      if (/API access blocked|"code":200/i.test(safeMsg)) break;
     }
   }
-  console.log(`Rodada finalizada. Enviados agora: ${sent}/${due.length}.`);
-  if (due.length > 0 && sent < due.length) process.exitCode = 1;
+  console.log(`Rodada finalizada. Enviados agora: ${sent}/${due.length} | Falhas: ${failed}.`);
+  if (failed > 0) process.exitCode = 1;
 }
 
 main().catch(e => { console.error(e); process.exit(1); });

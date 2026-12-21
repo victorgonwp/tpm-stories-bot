@@ -39,6 +39,8 @@ jobs:
 
       - name: Sincronizar estado mais recente (anti-duplicação)
         run: |
+          git config user.name "tpm-stories-bot"
+          git config user.email "bot@users.noreply.github.com"
           git fetch origin main
           git checkout -B main origin/main
 
@@ -56,6 +58,7 @@ jobs:
           RUN_MODE: ${{ inputs.mode || 'run' }}
           TEST_STORY_ID: ${{ inputs.story_id || '' }}
           LOOKBACK_MINUTES: '180'
+          USE_GIT_LOCK: 'true'
         run: node publish_due_stories.js
 
       - name: Salvar histórico published_state.json
