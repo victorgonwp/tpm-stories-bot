@@ -693,5 +693,10 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {}
+  "claimed": {
+    "2026-12-22_13:00_E14_Lidiane_Micro_DermapenClose": {
+      "claimed_at": "2026-12-22T16:00:41.568Z",
+      "run_id": "51103259272"
+    }
+  }
 }
