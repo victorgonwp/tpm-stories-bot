@@ -670,6 +670,11 @@
       "creation_id": "18109319510410405",
       "media_id": "18136069183818537",
       "published_at": "2026-12-21T23:30:44.602Z"
+    },
+    "2026-12-22_09:00_C10_Lidiane_Toxina_NaturalSemTravar": {
+      "creation_id": "18109402298410405",
+      "media_id": "18125379967990533",
+      "published_at": "2026-12-22T12:00:50.789Z"
     }
   },
   "probe_14dez": {
@@ -688,10 +693,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-22_09:00_C10_Lidiane_Toxina_NaturalSemTravar": {
-      "claimed_at": "2026-12-22T12:00:35.540Z",
-      "run_id": "51051968979"
-    }
-  }
+  "claimed": {}
 }
