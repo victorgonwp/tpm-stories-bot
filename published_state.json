@@ -680,6 +680,11 @@
       "creation_id": "18109440230410405",
       "media_id": "18168479584497713",
       "published_at": "2026-12-22T16:00:55.548Z"
+    },
+    "2026-12-22_17:30_F12_Lidiane_Capilar_Protocolo21Dias": {
+      "creation_id": "18109479467410405",
+      "media_id": "18460766968120277",
+      "published_at": "2026-12-22T20:30:41.940Z"
     }
   },
   "probe_14dez": {
@@ -698,10 +703,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-22_17:30_F12_Lidiane_Capilar_Protocolo21Dias": {
-      "claimed_at": "2026-12-22T20:30:30.158Z",
-      "run_id": "51162311166"
-    }
-  }
+  "claimed": {}
 }
