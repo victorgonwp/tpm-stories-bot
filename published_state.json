@@ -685,6 +685,11 @@
       "creation_id": "18109479467410405",
       "media_id": "18460766968120277",
       "published_at": "2026-12-22T20:30:41.940Z"
+    },
+    "2026-12-22_20:30_B12_Lidiane_TabelaASCE": {
+      "creation_id": "18109503308410405",
+      "media_id": "18086336645445355",
+      "published_at": "2026-12-22T23:30:41.584Z"
     }
   },
   "probe_14dez": {
@@ -703,10 +708,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-22_20:30_B12_Lidiane_TabelaASCE": {
-      "claimed_at": "2026-12-22T23:30:29.274Z",
-      "run_id": "51198163621"
-    }
-  }
+  "claimed": {}
 }
