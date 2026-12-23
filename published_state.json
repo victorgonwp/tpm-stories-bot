@@ -695,6 +695,11 @@
       "creation_id": "18109597769410405",
       "media_id": "18018910508990866",
       "published_at": "2026-12-23T12:00:58.133Z"
+    },
+    "2026-12-23_13:00_E11_Lidiane_Micro_ColagenoAmpola": {
+      "creation_id": "18109632047410405",
+      "media_id": "18202616074401392",
+      "published_at": "2026-12-23T16:00:55.546Z"
     }
   },
   "probe_14dez": {
@@ -713,10 +718,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-23_13:00_E11_Lidiane_Micro_ColagenoAmpola": {
-      "claimed_at": "2026-12-23T16:00:39.347Z",
-      "run_id": "51375836265"
-    }
-  }
+  "claimed": {}
 }
