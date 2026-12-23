@@ -700,6 +700,11 @@
       "creation_id": "18109632047410405",
       "media_id": "18202616074401392",
       "published_at": "2026-12-23T16:00:55.546Z"
+    },
+    "2026-12-23_17:30_F13_Lidiane_Capilar_RiscaFeminina": {
+      "creation_id": "18109671008410405",
+      "media_id": "17960338314296261",
+      "published_at": "2026-12-23T20:30:44.674Z"
     }
   },
   "probe_14dez": {
@@ -718,10 +723,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-23_17:30_F13_Lidiane_Capilar_RiscaFeminina": {
-      "claimed_at": "2026-12-23T20:30:29.066Z",
-      "run_id": "51431236052"
-    }
-  }
+  "claimed": {}
 }
