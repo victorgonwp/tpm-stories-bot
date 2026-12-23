@@ -718,5 +718,10 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {}
+  "claimed": {
+    "2026-12-23_17:30_F13_Lidiane_Capilar_RiscaFeminina": {
+      "claimed_at": "2026-12-23T20:30:29.066Z",
+      "run_id": "51431236052"
+    }
+  }
 }
