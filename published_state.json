@@ -713,5 +713,10 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {}
+  "claimed": {
+    "2026-12-23_13:00_E11_Lidiane_Micro_ColagenoAmpola": {
+      "claimed_at": "2026-12-23T16:00:39.347Z",
+      "run_id": "51375836265"
+    }
+  }
 }
