@@ -738,5 +738,10 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {}
+  "claimed": {
+    "2026-12-24_16:30_C15_Lidiane_Toxina_FimCaraBrava": {
+      "claimed_at": "2026-12-24T19:30:30.783Z",
+      "run_id": "51653204990"
+    }
+  }
 }
