@@ -720,6 +720,11 @@
       "creation_id": "18109827050410405",
       "media_id": "18223592275358009",
       "published_at": "2026-12-24T16:00:52.259Z"
+    },
+    "2026-12-24_16:30_C15_Lidiane_Toxina_FimCaraBrava": {
+      "creation_id": "18109859618410405",
+      "media_id": "18106170908386272",
+      "published_at": "2026-12-24T19:30:42.441Z"
     }
   },
   "probe_14dez": {
@@ -738,10 +743,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-24_16:30_C15_Lidiane_Toxina_FimCaraBrava": {
-      "claimed_at": "2026-12-24T19:30:30.783Z",
-      "run_id": "51653204990"
-    }
-  }
+  "claimed": {}
 }
