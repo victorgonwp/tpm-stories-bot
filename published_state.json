@@ -745,6 +745,11 @@
       "creation_id": "18110076098410405",
       "media_id": "18002596686020986",
       "published_at": "2026-12-25T20:00:55.119Z"
+    },
+    "2026-12-25_20:00_F11_Lidiane_Capilar_MasculinoUnissex": {
+      "creation_id": "18110096306410405",
+      "media_id": "17927671602464920",
+      "published_at": "2026-12-25T23:00:49.822Z"
     }
   },
   "probe_14dez": {
@@ -763,10 +768,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-25_20:00_F11_Lidiane_Capilar_MasculinoUnissex": {
-      "claimed_at": "2026-12-25T23:00:35.953Z",
-      "run_id": "51861081655"
-    }
-  }
+  "claimed": {}
 }
