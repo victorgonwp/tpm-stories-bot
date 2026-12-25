@@ -758,5 +758,10 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {}
+  "claimed": {
+    "2026-12-25_17:00_E16_Lidiane_Micro_SalviaDermapen": {
+      "claimed_at": "2026-12-25T20:00:40.351Z",
+      "run_id": "51840233713"
+    }
+  }
 }
