@@ -740,6 +740,11 @@
       "creation_id": "18110050496410405",
       "media_id": "18032969267697510",
       "published_at": "2026-12-25T17:00:50.718Z"
+    },
+    "2026-12-25_17:00_E16_Lidiane_Micro_SalviaDermapen": {
+      "creation_id": "18110076098410405",
+      "media_id": "18002596686020986",
+      "published_at": "2026-12-25T20:00:55.119Z"
     }
   },
   "probe_14dez": {
@@ -758,10 +763,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-25_17:00_E16_Lidiane_Micro_SalviaDermapen": {
-      "claimed_at": "2026-12-25T20:00:40.351Z",
-      "run_id": "51840233713"
-    }
-  }
+  "claimed": {}
 }
