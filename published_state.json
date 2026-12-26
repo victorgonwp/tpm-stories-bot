@@ -750,6 +750,11 @@
       "creation_id": "18110096306410405",
       "media_id": "17927671602464920",
       "published_at": "2026-12-25T23:00:49.822Z"
+    },
+    "2026-12-26_09:00_C16_Lidiane_Toxina_PeleLisaFotos": {
+      "creation_id": "18110204582410405",
+      "media_id": "18347919517260744",
+      "published_at": "2026-12-26T12:00:49.868Z"
     }
   },
   "probe_14dez": {
@@ -768,10 +773,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-26_09:00_C16_Lidiane_Toxina_PeleLisaFotos": {
-      "claimed_at": "2026-12-26T12:00:36.331Z",
-      "run_id": "51944600022"
-    }
-  }
+  "claimed": {}
 }
