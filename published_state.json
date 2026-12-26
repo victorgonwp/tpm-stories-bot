@@ -778,5 +778,10 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {}
+  "claimed": {
+    "2026-12-26_17:30_F14_Lidiane_Capilar_SobrancelhaBarba": {
+      "claimed_at": "2026-12-26T20:30:32.236Z",
+      "run_id": "52004453659"
+    }
+  }
 }
