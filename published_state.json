@@ -755,6 +755,11 @@
       "creation_id": "18110204582410405",
       "media_id": "18347919517260744",
       "published_at": "2026-12-26T12:00:49.868Z"
+    },
+    "2026-12-26_13:00_E17_Lidiane_Micro_TexturaFina": {
+      "creation_id": "18110262932410405",
+      "media_id": "18095504639256359",
+      "published_at": "2026-12-26T16:00:47.430Z"
     }
   },
   "probe_14dez": {
@@ -773,10 +778,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-26_13:00_E17_Lidiane_Micro_TexturaFina": {
-      "claimed_at": "2026-12-26T16:00:34.694Z",
-      "run_id": "51971962522"
-    }
-  }
+  "claimed": {}
 }
