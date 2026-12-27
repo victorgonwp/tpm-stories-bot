@@ -780,6 +780,11 @@
       "creation_id": "18110480165410405",
       "media_id": "17928518820222073",
       "published_at": "2026-12-27T16:30:58.806Z"
+    },
+    "2026-12-27_17:00_B09_Lidiane_UltimosHorariosDez": {
+      "creation_id": "18110526437410405",
+      "media_id": "18139463689704156",
+      "published_at": "2026-12-27T20:00:46.825Z"
     }
   },
   "probe_14dez": {
@@ -798,10 +803,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-27_17:00_B09_Lidiane_UltimosHorariosDez": {
-      "claimed_at": "2026-12-27T20:00:33.674Z",
-      "run_id": "52163556186"
-    }
-  }
+  "claimed": {}
 }
