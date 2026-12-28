@@ -805,6 +805,11 @@
       "creation_id": "18110708891410405",
       "media_id": "17881082832650155",
       "published_at": "2026-12-28T20:30:45.774Z"
+    },
+    "2026-12-28_20:30_B16_Lidiane_MenuCompletoSalvia": {
+      "creation_id": "18110725262410405",
+      "media_id": "17885802696543928",
+      "published_at": "2026-12-28T23:30:48.354Z"
     }
   },
   "probe_14dez": {
@@ -823,10 +828,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-28_20:30_B16_Lidiane_MenuCompletoSalvia": {
-      "claimed_at": "2026-12-28T23:30:33.976Z",
-      "run_id": "52408779010"
-    }
-  }
+  "claimed": {}
 }
