@@ -813,5 +813,10 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {}
+  "claimed": {
+    "2026-12-28_13:00_E10_Lidiane_Micro_SRLVRotuloMascara": {
+      "claimed_at": "2026-12-28T16:00:40.449Z",
+      "run_id": "52331831985"
+    }
+  }
 }
