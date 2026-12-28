@@ -823,5 +823,10 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {}
+  "claimed": {
+    "2026-12-28_20:30_B16_Lidiane_MenuCompletoSalvia": {
+      "claimed_at": "2026-12-28T23:30:33.976Z",
+      "run_id": "52408779010"
+    }
+  }
 }
