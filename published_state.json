@@ -800,6 +800,11 @@
       "creation_id": "18110675135410405",
       "media_id": "18135485560861554",
       "published_at": "2026-12-28T16:00:53.737Z"
+    },
+    "2026-12-28_17:30_F16_Lidiane_Capilar_UltimosDias400": {
+      "creation_id": "18110708891410405",
+      "media_id": "17881082832650155",
+      "published_at": "2026-12-28T20:30:45.774Z"
     }
   },
   "probe_14dez": {
@@ -818,10 +823,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-28_17:30_F16_Lidiane_Capilar_UltimosDias400": {
-      "claimed_at": "2026-12-28T20:30:32.311Z",
-      "run_id": "52379496734"
-    }
-  }
+  "claimed": {}
 }
