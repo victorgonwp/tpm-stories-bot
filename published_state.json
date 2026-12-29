@@ -820,6 +820,11 @@
       "creation_id": "18110869244410405",
       "media_id": "18119726528621235",
       "published_at": "2026-12-29T15:59:17.805Z"
+    },
+    "2026-12-29_17:30_F08_Lidiane_Capilar_HRLVRotuloSorriso": {
+      "creation_id": "18110904959410405",
+      "media_id": "18151833511586606",
+      "published_at": "2026-12-29T20:30:44.638Z"
     }
   },
   "probe_14dez": {
@@ -838,10 +843,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-29_17:30_F08_Lidiane_Capilar_HRLVRotuloSorriso": {
-      "claimed_at": "2026-12-29T20:30:31.127Z",
-      "run_id": "52607533143"
-    }
-  }
+  "claimed": {}
 }
