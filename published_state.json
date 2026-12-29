@@ -828,5 +828,10 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {}
+  "claimed": {
+    "2026-12-29_09:00_C09_Lidiane_Toxina_SeringaSorriso": {
+      "claimed_at": "2026-12-29T12:00:39.559Z",
+      "run_id": "52515973944"
+    }
+  }
 }
