@@ -810,6 +810,11 @@
       "creation_id": "18110725262410405",
       "media_id": "17885802696543928",
       "published_at": "2026-12-28T23:30:48.354Z"
+    },
+    "2026-12-29_09:00_C09_Lidiane_Toxina_SeringaSorriso": {
+      "creation_id": "18110818223410405",
+      "media_id": "18114241066944325",
+      "published_at": "2026-12-29T12:00:51.535Z"
     }
   },
   "probe_14dez": {
@@ -828,10 +833,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-29_09:00_C09_Lidiane_Toxina_SeringaSorriso": {
-      "claimed_at": "2026-12-29T12:00:39.559Z",
-      "run_id": "52515973944"
-    }
-  }
+  "claimed": {}
 }
