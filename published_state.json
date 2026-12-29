@@ -833,5 +833,10 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {}
+  "claimed": {
+    "2026-12-29_13:00_E15_Lidiane_Micro_RecuperacaoRapida": {
+      "claimed_at": "2026-12-29T15:59:03.608Z",
+      "run_id": "52558285018"
+    }
+  }
 }
