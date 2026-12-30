@@ -2127,6 +2127,1176 @@
       "file": "03. Stories/G07_Lidiane_DuvidaAvaliacao.png",
       "linkKey": "bio",
       "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20dezembro"
+    },
+    {
+      "seq": 192,
+      "date": "2027-01-01",
+      "dow": "Sex",
+      "time": "10:00",
+      "id": "H09_Lidiane_FelizAnoNovo2027",
+      "file": "03. Stories/H09_Lidiane_FelizAnoNovo2027.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 193,
+      "date": "2027-01-01",
+      "dow": "Sex",
+      "time": "18:00",
+      "id": "B19_Lidiane_Comece2027Cuidando",
+      "file": "03. Stories/B19_Lidiane_Comece2027Cuidando.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 194,
+      "date": "2027-01-02",
+      "dow": "Sáb",
+      "time": "09:00",
+      "id": "C18_Lidiane_Toxina_Jan3Regioes590",
+      "file": "03. Stories/C18_Lidiane_Toxina_Jan3Regioes590.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 195,
+      "date": "2027-01-02",
+      "dow": "Sáb",
+      "time": "13:00",
+      "id": "E20_Lidiane_Micro_JanSRLVMascara",
+      "file": "03. Stories/E20_Lidiane_Micro_JanSRLVMascara.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 196,
+      "date": "2027-01-02",
+      "dow": "Sáb",
+      "time": "17:30",
+      "id": "F18_Lidiane_Capilar_JanHRLVSorriso",
+      "file": "03. Stories/F18_Lidiane_Capilar_JanHRLVSorriso.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 197,
+      "date": "2027-01-02",
+      "dow": "Sáb",
+      "time": "20:30",
+      "id": "B18_Lidiane_AgendaJaneiroAberta",
+      "file": "03. Stories/B18_Lidiane_AgendaJaneiroAberta.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 198,
+      "date": "2027-01-03",
+      "dow": "Dom",
+      "time": "10:00",
+      "id": "C19_Lidiane_Toxina_JanMenos197",
+      "file": "03. Stories/C19_Lidiane_Toxina_JanMenos197.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 199,
+      "date": "2027-01-03",
+      "dow": "Dom",
+      "time": "14:00",
+      "id": "F19_Lidiane_Capilar_JanPosEmagrecimento",
+      "file": "03. Stories/F19_Lidiane_Capilar_JanPosEmagrecimento.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 200,
+      "date": "2027-01-03",
+      "dow": "Dom",
+      "time": "18:30",
+      "id": "G09_Lidiane_JanAvaliacao",
+      "file": "03. Stories/G09_Lidiane_JanAvaliacao.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20receber%20o%20catalogo%20oficial"
+    },
+    {
+      "seq": 201,
+      "date": "2027-01-04",
+      "dow": "Seg",
+      "time": "09:00",
+      "id": "C21_Lidiane_Toxina_JanRapida20a30",
+      "file": "03. Stories/C21_Lidiane_Toxina_JanRapida20a30.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 202,
+      "date": "2027-01-04",
+      "dow": "Seg",
+      "time": "13:00",
+      "id": "E21_Lidiane_Micro_JanMelasmaVico",
+      "file": "03. Stories/E21_Lidiane_Micro_JanMelasmaVico.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 203,
+      "date": "2027-01-04",
+      "dow": "Seg",
+      "time": "17:30",
+      "id": "F17_Lidiane_Capilar_JanQueda400",
+      "file": "03. Stories/F17_Lidiane_Capilar_JanQueda400.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 204,
+      "date": "2027-01-04",
+      "dow": "Seg",
+      "time": "20:30",
+      "id": "B19_Lidiane_Comece2027Cuidando",
+      "file": "03. Stories/B19_Lidiane_Comece2027Cuidando.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 205,
+      "date": "2027-01-05",
+      "dow": "Ter",
+      "time": "09:00",
+      "id": "C22_Lidiane_Toxina_JanOlharLeve",
+      "file": "03. Stories/C22_Lidiane_Toxina_JanOlharLeve.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 206,
+      "date": "2027-01-05",
+      "dow": "Ter",
+      "time": "13:00",
+      "id": "E19_Lidiane_Micro_JanASCE400",
+      "file": "03. Stories/E19_Lidiane_Micro_JanASCE400.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 207,
+      "date": "2027-01-05",
+      "dow": "Ter",
+      "time": "17:30",
+      "id": "F20_Lidiane_Capilar_JanHRLVMascara",
+      "file": "03. Stories/F20_Lidiane_Capilar_JanHRLVMascara.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 208,
+      "date": "2027-01-05",
+      "dow": "Ter",
+      "time": "20:30",
+      "id": "B20_Lidiane_ProtocolosASCEJaneiro",
+      "file": "03. Stories/B20_Lidiane_ProtocolosASCEJaneiro.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 209,
+      "date": "2027-01-06",
+      "dow": "Qua",
+      "time": "09:00",
+      "id": "C23_Lidiane_Toxina_JanVincoGlabela",
+      "file": "03. Stories/C23_Lidiane_Toxina_JanVincoGlabela.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 210,
+      "date": "2027-01-06",
+      "dow": "Qua",
+      "time": "13:00",
+      "id": "E22_Lidiane_Micro_JanPorosAcne",
+      "file": "03. Stories/E22_Lidiane_Micro_JanPorosAcne.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 211,
+      "date": "2027-01-06",
+      "dow": "Qua",
+      "time": "17:30",
+      "id": "F18_Lidiane_Capilar_JanHRLVSorriso",
+      "file": "03. Stories/F18_Lidiane_Capilar_JanHRLVSorriso.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 212,
+      "date": "2027-01-06",
+      "dow": "Qua",
+      "time": "20:30",
+      "id": "G10_Lidiane_JanCatalogoOficial",
+      "file": "03. Stories/G10_Lidiane_JanCatalogoOficial.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20receber%20o%20catalogo%20oficial"
+    },
+    {
+      "seq": 213,
+      "date": "2027-01-07",
+      "dow": "Qui",
+      "time": "09:00",
+      "id": "C20_Lidiane_Toxina_JanSemTravar",
+      "file": "03. Stories/C20_Lidiane_Toxina_JanSemTravar.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 214,
+      "date": "2027-01-07",
+      "dow": "Qui",
+      "time": "13:00",
+      "id": "E23_Lidiane_Micro_JanColageno2027",
+      "file": "03. Stories/E23_Lidiane_Micro_JanColageno2027.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 215,
+      "date": "2027-01-07",
+      "dow": "Qui",
+      "time": "17:30",
+      "id": "F19_Lidiane_Capilar_JanPosEmagrecimento",
+      "file": "03. Stories/F19_Lidiane_Capilar_JanPosEmagrecimento.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 216,
+      "date": "2027-01-07",
+      "dow": "Qui",
+      "time": "20:30",
+      "id": "B21_Lidiane_HorariosJaneiroJaleco",
+      "file": "03. Stories/B21_Lidiane_HorariosJaneiroJaleco.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 217,
+      "date": "2027-01-08",
+      "dow": "Sex",
+      "time": "09:00",
+      "id": "C19_Lidiane_Toxina_JanMenos197",
+      "file": "03. Stories/C19_Lidiane_Toxina_JanMenos197.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 218,
+      "date": "2027-01-08",
+      "dow": "Sex",
+      "time": "13:00",
+      "id": "E20_Lidiane_Micro_JanSRLVMascara",
+      "file": "03. Stories/E20_Lidiane_Micro_JanSRLVMascara.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 219,
+      "date": "2027-01-08",
+      "dow": "Sex",
+      "time": "17:30",
+      "id": "F20_Lidiane_Capilar_JanHRLVMascara",
+      "file": "03. Stories/F20_Lidiane_Capilar_JanHRLVMascara.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 220,
+      "date": "2027-01-08",
+      "dow": "Sex",
+      "time": "20:30",
+      "id": "B17_Lidiane_TabelaJaneiro",
+      "file": "03. Stories/B17_Lidiane_TabelaJaneiro.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 221,
+      "date": "2027-01-09",
+      "dow": "Sáb",
+      "time": "09:00",
+      "id": "C21_Lidiane_Toxina_JanRapida20a30",
+      "file": "03. Stories/C21_Lidiane_Toxina_JanRapida20a30.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 222,
+      "date": "2027-01-09",
+      "dow": "Sáb",
+      "time": "13:00",
+      "id": "E21_Lidiane_Micro_JanMelasmaVico",
+      "file": "03. Stories/E21_Lidiane_Micro_JanMelasmaVico.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 223,
+      "date": "2027-01-09",
+      "dow": "Sáb",
+      "time": "17:30",
+      "id": "F18_Lidiane_Capilar_JanHRLVSorriso",
+      "file": "03. Stories/F18_Lidiane_Capilar_JanHRLVSorriso.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 224,
+      "date": "2027-01-09",
+      "dow": "Sáb",
+      "time": "20:30",
+      "id": "B22_Lidiane_MenuJaneiroSalvia",
+      "file": "03. Stories/B22_Lidiane_MenuJaneiroSalvia.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 225,
+      "date": "2027-01-10",
+      "dow": "Dom",
+      "time": "10:00",
+      "id": "C22_Lidiane_Toxina_JanOlharLeve",
+      "file": "03. Stories/C22_Lidiane_Toxina_JanOlharLeve.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 226,
+      "date": "2027-01-10",
+      "dow": "Dom",
+      "time": "14:00",
+      "id": "E22_Lidiane_Micro_JanPorosAcne",
+      "file": "03. Stories/E22_Lidiane_Micro_JanPorosAcne.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 227,
+      "date": "2027-01-10",
+      "dow": "Dom",
+      "time": "18:30",
+      "id": "B18_Lidiane_AgendaJaneiroAberta",
+      "file": "03. Stories/B18_Lidiane_AgendaJaneiroAberta.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 228,
+      "date": "2027-01-11",
+      "dow": "Seg",
+      "time": "09:00",
+      "id": "C18_Lidiane_Toxina_Jan3Regioes590",
+      "file": "03. Stories/C18_Lidiane_Toxina_Jan3Regioes590.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 229,
+      "date": "2027-01-11",
+      "dow": "Seg",
+      "time": "13:00",
+      "id": "E23_Lidiane_Micro_JanColageno2027",
+      "file": "03. Stories/E23_Lidiane_Micro_JanColageno2027.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 230,
+      "date": "2027-01-11",
+      "dow": "Seg",
+      "time": "17:30",
+      "id": "F19_Lidiane_Capilar_JanPosEmagrecimento",
+      "file": "03. Stories/F19_Lidiane_Capilar_JanPosEmagrecimento.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 231,
+      "date": "2027-01-11",
+      "dow": "Seg",
+      "time": "20:30",
+      "id": "B19_Lidiane_Comece2027Cuidando",
+      "file": "03. Stories/B19_Lidiane_Comece2027Cuidando.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 232,
+      "date": "2027-01-12",
+      "dow": "Ter",
+      "time": "09:00",
+      "id": "C23_Lidiane_Toxina_JanVincoGlabela",
+      "file": "03. Stories/C23_Lidiane_Toxina_JanVincoGlabela.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 233,
+      "date": "2027-01-12",
+      "dow": "Ter",
+      "time": "13:00",
+      "id": "E20_Lidiane_Micro_JanSRLVMascara",
+      "file": "03. Stories/E20_Lidiane_Micro_JanSRLVMascara.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 234,
+      "date": "2027-01-12",
+      "dow": "Ter",
+      "time": "17:30",
+      "id": "F20_Lidiane_Capilar_JanHRLVMascara",
+      "file": "03. Stories/F20_Lidiane_Capilar_JanHRLVMascara.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 235,
+      "date": "2027-01-12",
+      "dow": "Ter",
+      "time": "20:30",
+      "id": "G09_Lidiane_JanAvaliacao",
+      "file": "03. Stories/G09_Lidiane_JanAvaliacao.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20receber%20o%20catalogo%20oficial"
+    },
+    {
+      "seq": 236,
+      "date": "2027-01-13",
+      "dow": "Qua",
+      "time": "09:00",
+      "id": "C19_Lidiane_Toxina_JanMenos197",
+      "file": "03. Stories/C19_Lidiane_Toxina_JanMenos197.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 237,
+      "date": "2027-01-13",
+      "dow": "Qua",
+      "time": "13:00",
+      "id": "E19_Lidiane_Micro_JanASCE400",
+      "file": "03. Stories/E19_Lidiane_Micro_JanASCE400.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 238,
+      "date": "2027-01-13",
+      "dow": "Qua",
+      "time": "17:30",
+      "id": "F18_Lidiane_Capilar_JanHRLVSorriso",
+      "file": "03. Stories/F18_Lidiane_Capilar_JanHRLVSorriso.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 239,
+      "date": "2027-01-13",
+      "dow": "Qua",
+      "time": "20:30",
+      "id": "B20_Lidiane_ProtocolosASCEJaneiro",
+      "file": "03. Stories/B20_Lidiane_ProtocolosASCEJaneiro.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 240,
+      "date": "2027-01-14",
+      "dow": "Qui",
+      "time": "09:00",
+      "id": "C20_Lidiane_Toxina_JanSemTravar",
+      "file": "03. Stories/C20_Lidiane_Toxina_JanSemTravar.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 241,
+      "date": "2027-01-14",
+      "dow": "Qui",
+      "time": "13:00",
+      "id": "E21_Lidiane_Micro_JanMelasmaVico",
+      "file": "03. Stories/E21_Lidiane_Micro_JanMelasmaVico.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 242,
+      "date": "2027-01-14",
+      "dow": "Qui",
+      "time": "17:30",
+      "id": "F19_Lidiane_Capilar_JanPosEmagrecimento",
+      "file": "03. Stories/F19_Lidiane_Capilar_JanPosEmagrecimento.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 243,
+      "date": "2027-01-14",
+      "dow": "Qui",
+      "time": "20:30",
+      "id": "B21_Lidiane_HorariosJaneiroJaleco",
+      "file": "03. Stories/B21_Lidiane_HorariosJaneiroJaleco.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 244,
+      "date": "2027-01-15",
+      "dow": "Sex",
+      "time": "09:00",
+      "id": "C21_Lidiane_Toxina_JanRapida20a30",
+      "file": "03. Stories/C21_Lidiane_Toxina_JanRapida20a30.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 245,
+      "date": "2027-01-15",
+      "dow": "Sex",
+      "time": "13:00",
+      "id": "E22_Lidiane_Micro_JanPorosAcne",
+      "file": "03. Stories/E22_Lidiane_Micro_JanPorosAcne.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 246,
+      "date": "2027-01-15",
+      "dow": "Sex",
+      "time": "17:30",
+      "id": "F20_Lidiane_Capilar_JanHRLVMascara",
+      "file": "03. Stories/F20_Lidiane_Capilar_JanHRLVMascara.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 247,
+      "date": "2027-01-15",
+      "dow": "Sex",
+      "time": "20:30",
+      "id": "B22_Lidiane_MenuJaneiroSalvia",
+      "file": "03. Stories/B22_Lidiane_MenuJaneiroSalvia.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 248,
+      "date": "2027-01-16",
+      "dow": "Sáb",
+      "time": "09:00",
+      "id": "C22_Lidiane_Toxina_JanOlharLeve",
+      "file": "03. Stories/C22_Lidiane_Toxina_JanOlharLeve.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 249,
+      "date": "2027-01-16",
+      "dow": "Sáb",
+      "time": "13:00",
+      "id": "E23_Lidiane_Micro_JanColageno2027",
+      "file": "03. Stories/E23_Lidiane_Micro_JanColageno2027.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 250,
+      "date": "2027-01-16",
+      "dow": "Sáb",
+      "time": "17:30",
+      "id": "F21_Lidiane_Capilar_JanMasculino",
+      "file": "03. Stories/F21_Lidiane_Capilar_JanMasculino.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 251,
+      "date": "2027-01-16",
+      "dow": "Sáb",
+      "time": "20:30",
+      "id": "B18_Lidiane_AgendaJaneiroAberta",
+      "file": "03. Stories/B18_Lidiane_AgendaJaneiroAberta.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 252,
+      "date": "2027-01-17",
+      "dow": "Dom",
+      "time": "10:00",
+      "id": "C23_Lidiane_Toxina_JanVincoGlabela",
+      "file": "03. Stories/C23_Lidiane_Toxina_JanVincoGlabela.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 253,
+      "date": "2027-01-17",
+      "dow": "Dom",
+      "time": "14:00",
+      "id": "F18_Lidiane_Capilar_JanHRLVSorriso",
+      "file": "03. Stories/F18_Lidiane_Capilar_JanHRLVSorriso.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 254,
+      "date": "2027-01-17",
+      "dow": "Dom",
+      "time": "18:30",
+      "id": "G10_Lidiane_JanCatalogoOficial",
+      "file": "03. Stories/G10_Lidiane_JanCatalogoOficial.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20receber%20o%20catalogo%20oficial"
+    },
+    {
+      "seq": 255,
+      "date": "2027-01-18",
+      "dow": "Seg",
+      "time": "09:00",
+      "id": "C19_Lidiane_Toxina_JanMenos197",
+      "file": "03. Stories/C19_Lidiane_Toxina_JanMenos197.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 256,
+      "date": "2027-01-18",
+      "dow": "Seg",
+      "time": "13:00",
+      "id": "E20_Lidiane_Micro_JanSRLVMascara",
+      "file": "03. Stories/E20_Lidiane_Micro_JanSRLVMascara.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 257,
+      "date": "2027-01-18",
+      "dow": "Seg",
+      "time": "17:30",
+      "id": "F19_Lidiane_Capilar_JanPosEmagrecimento",
+      "file": "03. Stories/F19_Lidiane_Capilar_JanPosEmagrecimento.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 258,
+      "date": "2027-01-18",
+      "dow": "Seg",
+      "time": "20:30",
+      "id": "G09_Lidiane_JanAvaliacao",
+      "file": "03. Stories/G09_Lidiane_JanAvaliacao.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20receber%20o%20catalogo%20oficial"
+    },
+    {
+      "seq": 259,
+      "date": "2027-01-19",
+      "dow": "Ter",
+      "time": "09:00",
+      "id": "C18_Lidiane_Toxina_Jan3Regioes590",
+      "file": "03. Stories/C18_Lidiane_Toxina_Jan3Regioes590.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 260,
+      "date": "2027-01-19",
+      "dow": "Ter",
+      "time": "13:00",
+      "id": "E21_Lidiane_Micro_JanMelasmaVico",
+      "file": "03. Stories/E21_Lidiane_Micro_JanMelasmaVico.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 261,
+      "date": "2027-01-19",
+      "dow": "Ter",
+      "time": "17:30",
+      "id": "F20_Lidiane_Capilar_JanHRLVMascara",
+      "file": "03. Stories/F20_Lidiane_Capilar_JanHRLVMascara.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 262,
+      "date": "2027-01-19",
+      "dow": "Ter",
+      "time": "20:30",
+      "id": "B19_Lidiane_Comece2027Cuidando",
+      "file": "03. Stories/B19_Lidiane_Comece2027Cuidando.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 263,
+      "date": "2027-01-20",
+      "dow": "Qua",
+      "time": "09:00",
+      "id": "C21_Lidiane_Toxina_JanRapida20a30",
+      "file": "03. Stories/C21_Lidiane_Toxina_JanRapida20a30.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 264,
+      "date": "2027-01-20",
+      "dow": "Qua",
+      "time": "13:00",
+      "id": "E22_Lidiane_Micro_JanPorosAcne",
+      "file": "03. Stories/E22_Lidiane_Micro_JanPorosAcne.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 265,
+      "date": "2027-01-20",
+      "dow": "Qua",
+      "time": "17:30",
+      "id": "F18_Lidiane_Capilar_JanHRLVSorriso",
+      "file": "03. Stories/F18_Lidiane_Capilar_JanHRLVSorriso.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 266,
+      "date": "2027-01-20",
+      "dow": "Qua",
+      "time": "20:30",
+      "id": "B17_Lidiane_TabelaJaneiro",
+      "file": "03. Stories/B17_Lidiane_TabelaJaneiro.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 267,
+      "date": "2027-01-21",
+      "dow": "Qui",
+      "time": "09:00",
+      "id": "C22_Lidiane_Toxina_JanOlharLeve",
+      "file": "03. Stories/C22_Lidiane_Toxina_JanOlharLeve.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 268,
+      "date": "2027-01-21",
+      "dow": "Qui",
+      "time": "13:00",
+      "id": "E23_Lidiane_Micro_JanColageno2027",
+      "file": "03. Stories/E23_Lidiane_Micro_JanColageno2027.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 269,
+      "date": "2027-01-21",
+      "dow": "Qui",
+      "time": "17:30",
+      "id": "F19_Lidiane_Capilar_JanPosEmagrecimento",
+      "file": "03. Stories/F19_Lidiane_Capilar_JanPosEmagrecimento.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 270,
+      "date": "2027-01-21",
+      "dow": "Qui",
+      "time": "20:30",
+      "id": "B20_Lidiane_ProtocolosASCEJaneiro",
+      "file": "03. Stories/B20_Lidiane_ProtocolosASCEJaneiro.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 271,
+      "date": "2027-01-22",
+      "dow": "Sex",
+      "time": "09:00",
+      "id": "C23_Lidiane_Toxina_JanVincoGlabela",
+      "file": "03. Stories/C23_Lidiane_Toxina_JanVincoGlabela.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 272,
+      "date": "2027-01-22",
+      "dow": "Sex",
+      "time": "13:00",
+      "id": "E20_Lidiane_Micro_JanSRLVMascara",
+      "file": "03. Stories/E20_Lidiane_Micro_JanSRLVMascara.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 273,
+      "date": "2027-01-22",
+      "dow": "Sex",
+      "time": "17:30",
+      "id": "F17_Lidiane_Capilar_JanQueda400",
+      "file": "03. Stories/F17_Lidiane_Capilar_JanQueda400.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 274,
+      "date": "2027-01-22",
+      "dow": "Sex",
+      "time": "20:30",
+      "id": "B21_Lidiane_HorariosJaneiroJaleco",
+      "file": "03. Stories/B21_Lidiane_HorariosJaneiroJaleco.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 275,
+      "date": "2027-01-23",
+      "dow": "Sáb",
+      "time": "09:00",
+      "id": "C20_Lidiane_Toxina_JanSemTravar",
+      "file": "03. Stories/C20_Lidiane_Toxina_JanSemTravar.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 276,
+      "date": "2027-01-23",
+      "dow": "Sáb",
+      "time": "13:00",
+      "id": "E21_Lidiane_Micro_JanMelasmaVico",
+      "file": "03. Stories/E21_Lidiane_Micro_JanMelasmaVico.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 277,
+      "date": "2027-01-23",
+      "dow": "Sáb",
+      "time": "17:30",
+      "id": "F20_Lidiane_Capilar_JanHRLVMascara",
+      "file": "03. Stories/F20_Lidiane_Capilar_JanHRLVMascara.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 278,
+      "date": "2027-01-23",
+      "dow": "Sáb",
+      "time": "20:30",
+      "id": "B22_Lidiane_MenuJaneiroSalvia",
+      "file": "03. Stories/B22_Lidiane_MenuJaneiroSalvia.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 279,
+      "date": "2027-01-24",
+      "dow": "Dom",
+      "time": "10:00",
+      "id": "C19_Lidiane_Toxina_JanMenos197",
+      "file": "03. Stories/C19_Lidiane_Toxina_JanMenos197.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 280,
+      "date": "2027-01-24",
+      "dow": "Dom",
+      "time": "14:00",
+      "id": "E22_Lidiane_Micro_JanPorosAcne",
+      "file": "03. Stories/E22_Lidiane_Micro_JanPorosAcne.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 281,
+      "date": "2027-01-24",
+      "dow": "Dom",
+      "time": "18:30",
+      "id": "B18_Lidiane_AgendaJaneiroAberta",
+      "file": "03. Stories/B18_Lidiane_AgendaJaneiroAberta.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 282,
+      "date": "2027-01-25",
+      "dow": "Seg",
+      "time": "09:00",
+      "id": "C21_Lidiane_Toxina_JanRapida20a30",
+      "file": "03. Stories/C21_Lidiane_Toxina_JanRapida20a30.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 283,
+      "date": "2027-01-25",
+      "dow": "Seg",
+      "time": "13:00",
+      "id": "E19_Lidiane_Micro_JanASCE400",
+      "file": "03. Stories/E19_Lidiane_Micro_JanASCE400.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 284,
+      "date": "2027-01-25",
+      "dow": "Seg",
+      "time": "17:30",
+      "id": "F18_Lidiane_Capilar_JanHRLVSorriso",
+      "file": "03. Stories/F18_Lidiane_Capilar_JanHRLVSorriso.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 285,
+      "date": "2027-01-25",
+      "dow": "Seg",
+      "time": "20:30",
+      "id": "B19_Lidiane_Comece2027Cuidando",
+      "file": "03. Stories/B19_Lidiane_Comece2027Cuidando.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 286,
+      "date": "2027-01-26",
+      "dow": "Ter",
+      "time": "09:00",
+      "id": "C18_Lidiane_Toxina_Jan3Regioes590",
+      "file": "03. Stories/C18_Lidiane_Toxina_Jan3Regioes590.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 287,
+      "date": "2027-01-26",
+      "dow": "Ter",
+      "time": "13:00",
+      "id": "E23_Lidiane_Micro_JanColageno2027",
+      "file": "03. Stories/E23_Lidiane_Micro_JanColageno2027.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 288,
+      "date": "2027-01-26",
+      "dow": "Ter",
+      "time": "17:30",
+      "id": "F19_Lidiane_Capilar_JanPosEmagrecimento",
+      "file": "03. Stories/F19_Lidiane_Capilar_JanPosEmagrecimento.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 289,
+      "date": "2027-01-26",
+      "dow": "Ter",
+      "time": "20:30",
+      "id": "B20_Lidiane_ProtocolosASCEJaneiro",
+      "file": "03. Stories/B20_Lidiane_ProtocolosASCEJaneiro.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 290,
+      "date": "2027-01-27",
+      "dow": "Qua",
+      "time": "09:00",
+      "id": "C22_Lidiane_Toxina_JanOlharLeve",
+      "file": "03. Stories/C22_Lidiane_Toxina_JanOlharLeve.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 291,
+      "date": "2027-01-27",
+      "dow": "Qua",
+      "time": "13:00",
+      "id": "E20_Lidiane_Micro_JanSRLVMascara",
+      "file": "03. Stories/E20_Lidiane_Micro_JanSRLVMascara.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 292,
+      "date": "2027-01-27",
+      "dow": "Qua",
+      "time": "17:30",
+      "id": "F20_Lidiane_Capilar_JanHRLVMascara",
+      "file": "03. Stories/F20_Lidiane_Capilar_JanHRLVMascara.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 293,
+      "date": "2027-01-27",
+      "dow": "Qua",
+      "time": "20:30",
+      "id": "B21_Lidiane_HorariosJaneiroJaleco",
+      "file": "03. Stories/B21_Lidiane_HorariosJaneiroJaleco.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 294,
+      "date": "2027-01-28",
+      "dow": "Qui",
+      "time": "09:00",
+      "id": "C23_Lidiane_Toxina_JanVincoGlabela",
+      "file": "03. Stories/C23_Lidiane_Toxina_JanVincoGlabela.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 295,
+      "date": "2027-01-28",
+      "dow": "Qui",
+      "time": "13:00",
+      "id": "E21_Lidiane_Micro_JanMelasmaVico",
+      "file": "03. Stories/E21_Lidiane_Micro_JanMelasmaVico.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 296,
+      "date": "2027-01-28",
+      "dow": "Qui",
+      "time": "17:30",
+      "id": "F21_Lidiane_Capilar_JanMasculino",
+      "file": "03. Stories/F21_Lidiane_Capilar_JanMasculino.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 297,
+      "date": "2027-01-28",
+      "dow": "Qui",
+      "time": "20:30",
+      "id": "B22_Lidiane_MenuJaneiroSalvia",
+      "file": "03. Stories/B22_Lidiane_MenuJaneiroSalvia.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 298,
+      "date": "2027-01-29",
+      "dow": "Sex",
+      "time": "09:00",
+      "id": "C19_Lidiane_Toxina_JanMenos197",
+      "file": "03. Stories/C19_Lidiane_Toxina_JanMenos197.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 299,
+      "date": "2027-01-29",
+      "dow": "Sex",
+      "time": "13:00",
+      "id": "E19_Lidiane_Micro_JanASCE400",
+      "file": "03. Stories/E19_Lidiane_Micro_JanASCE400.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 300,
+      "date": "2027-01-29",
+      "dow": "Sex",
+      "time": "17:30",
+      "id": "F18_Lidiane_Capilar_JanHRLVSorriso",
+      "file": "03. Stories/F18_Lidiane_Capilar_JanHRLVSorriso.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 301,
+      "date": "2027-01-29",
+      "dow": "Sex",
+      "time": "20:30",
+      "id": "B18_Lidiane_AgendaJaneiroAberta",
+      "file": "03. Stories/B18_Lidiane_AgendaJaneiroAberta.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20agendar%20em%20janeiro"
+    },
+    {
+      "seq": 302,
+      "date": "2027-01-30",
+      "dow": "Sáb",
+      "time": "09:00",
+      "id": "C21_Lidiane_Toxina_JanRapida20a30",
+      "file": "03. Stories/C21_Lidiane_Toxina_JanRapida20a30.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 303,
+      "date": "2027-01-30",
+      "dow": "Sáb",
+      "time": "13:00",
+      "id": "E22_Lidiane_Micro_JanPorosAcne",
+      "file": "03. Stories/E22_Lidiane_Micro_JanPorosAcne.png",
+      "linkKey": "micro",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Microagulhamento%20Facial%20com%20ASCE"
+    },
+    {
+      "seq": 304,
+      "date": "2027-01-30",
+      "dow": "Sáb",
+      "time": "17:30",
+      "id": "F19_Lidiane_Capilar_JanPosEmagrecimento",
+      "file": "03. Stories/F19_Lidiane_Capilar_JanPosEmagrecimento.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 305,
+      "date": "2027-01-30",
+      "dow": "Sáb",
+      "time": "20:30",
+      "id": "G10_Lidiane_JanCatalogoOficial",
+      "file": "03. Stories/G10_Lidiane_JanCatalogoOficial.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20receber%20o%20catalogo%20oficial"
+    },
+    {
+      "seq": 306,
+      "date": "2027-01-31",
+      "dow": "Dom",
+      "time": "10:00",
+      "id": "C22_Lidiane_Toxina_JanOlharLeve",
+      "file": "03. Stories/C22_Lidiane_Toxina_JanOlharLeve.png",
+      "linkKey": "toxina",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Toxina%20em%20janeiro"
+    },
+    {
+      "seq": 307,
+      "date": "2027-01-31",
+      "dow": "Dom",
+      "time": "14:00",
+      "id": "F20_Lidiane_Capilar_JanHRLVMascara",
+      "file": "03. Stories/F20_Lidiane_Capilar_JanHRLVMascara.png",
+      "linkKey": "capilar",
+      "linkUrl": "https://wa.me/5514981075877?text=Quero%20saber%20sobre%20Queda%20Capilar%20com%20ASCE"
+    },
+    {
+      "seq": 308,
+      "date": "2027-01-31",
+      "dow": "Dom",
+      "time": "18:30",
+      "id": "G09_Lidiane_JanAvaliacao",
+      "file": "03. Stories/G09_Lidiane_JanAvaliacao.png",
+      "linkKey": "bio",
+      "linkUrl": "https://wa.me/5514981075877?text=Ola%20quero%20receber%20o%20catalogo%20oficial"
     }
   ]
 }
