@@ -840,6 +840,11 @@
       "creation_id": "18111114332410405",
       "media_id": "18026671484950266",
       "published_at": "2026-12-30T16:01:08.025Z"
+    },
+    "2026-12-30_17:30_F15_Lidiane_Capilar_FiosFortesLoira": {
+      "creation_id": "18111172640410405",
+      "media_id": "18033998480870129",
+      "published_at": "2026-12-30T20:31:06.498Z"
     }
   },
   "probe_14dez": {
@@ -858,10 +863,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2026-12-30_17:30_F15_Lidiane_Capilar_FiosFortesLoira": {
-      "claimed_at": "2026-12-30T20:30:52.808Z",
-      "run_id": "52834048710"
-    }
-  }
+  "claimed": {}
 }
