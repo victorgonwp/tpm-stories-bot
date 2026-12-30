@@ -858,5 +858,10 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {}
+  "claimed": {
+    "2026-12-30_17:30_F15_Lidiane_Capilar_FiosFortesLoira": {
+      "claimed_at": "2026-12-30T20:30:52.808Z",
+      "run_id": "52834048710"
+    }
+  }
 }
