@@ -888,5 +888,10 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {}
+  "claimed": {
+    "2027-01-01_18:00_B19_Lidiane_Comece2027Cuidando": {
+      "claimed_at": "2027-01-01T21:00:30.931Z",
+      "run_id": "53198929187"
+    }
+  }
 }
