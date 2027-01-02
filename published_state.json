@@ -875,6 +875,11 @@
       "creation_id": "18111749324410405",
       "media_id": "17902268898684091",
       "published_at": "2027-01-01T21:00:44.085Z"
+    },
+    "2027-01-02_09:00_C18_Lidiane_Toxina_Jan3Regioes590": {
+      "creation_id": "18111844991410405",
+      "media_id": "18139934965776731",
+      "published_at": "2027-01-02T12:00:43.060Z"
     }
   },
   "probe_14dez": {
@@ -893,10 +898,5 @@
     "story_id": "C08_Lidiane_Toxina_3Regioes590",
     "creation_id": "18108928964410405"
   },
-  "claimed": {
-    "2027-01-02_09:00_C18_Lidiane_Toxina_Jan3Regioes590": {
-      "claimed_at": "2027-01-02T12:00:31.154Z",
-      "run_id": "53294309373"
-    }
-  }
+  "claimed": {}
 }
